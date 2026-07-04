@@ -1,0 +1,2 @@
+ID,Requisito,Tipo,Prioridad,Estado,Fuente,Fase_ADM,Impacto
+REQ-SEG-001,La arquitectura debe permitir registrar y consultar incidentes de seguridad ciudadana.,Funcional,Alta,Borrador,BMM,B/C,"Procesos, datos y aplicaciones"

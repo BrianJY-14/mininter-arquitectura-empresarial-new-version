@@ -1,0 +1,2 @@
+ID,Capacidad,Descripcion,Owner,Madurez_Actual,Madurez_Objetivo,Trazabilidad
+CAP-SEG-001,Gestion integrada de incidentes,"Coordinar registro, priorizacion y atencion de incidentes",Gerencia de Seguridad,2,4,REQ-SEG-001

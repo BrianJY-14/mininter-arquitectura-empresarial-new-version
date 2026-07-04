@@ -1,0 +1,2 @@
+ID,Nombre,Descripcion,Building_Blocks,Dependencias,Riesgo,Valor
+WP-SEG-001,Piloto de alertas integradas,Implementar piloto de registro y atencion de incidentes,APP-SEG-001; TEC-INT-001,REQ-SEG-001,Medio,Alto

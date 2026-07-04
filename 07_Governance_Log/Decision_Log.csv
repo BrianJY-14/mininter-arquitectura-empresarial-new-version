@@ -1,0 +1,2 @@
+ID,Decision,Racional,Impacto,Estado,Fecha,Responsable
+DEC-001,Separar repo documental y repo de aplicacion,Evitar mezclar codigo con evidencias,Alta,Aprobado,2026-07-03,Equipo AE

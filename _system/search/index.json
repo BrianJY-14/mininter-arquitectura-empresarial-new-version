@@ -1,0 +1,369 @@
+{
+  "generatedAt": "2026-07-03T22:48:15.800203+00:00",
+  "documents": [
+    {
+      "id": "GT-IND-001",
+      "name": "Indice_Maestro_Repositorio.csv",
+      "path": "00_Gestion_Trabajo/Indice_Maestro_Repositorio.csv",
+      "type": "Indice",
+      "admPhase": "Gestion",
+      "domain": "Gobierno",
+      "version": "v1.0",
+      "status": "Borrador",
+      "text": "Lista todos los componentes, ruta, version, estado, responsable y relacion con informe.\nID,Nombre,Tipo,Fase_ADM,Dominio,Version,Estado,Responsable,Ubicacion,Relacion\nGT-IND-001,Indice_Maestro_Repositorio.csv,Indice,Gestion,Gobierno,v1.0,Borrador,Equipo AE,00_Gestion_Trabajo/Indice_Maestro_Repositorio.csv,Informe ejecutivo y trazabilidad ADM\nGT-GLO-001,Glosario_Arquitectura.md,Documento,Gestion,Gobierno,v1.0,Borrador,Equipo AE,00_Gestion_Trabajo/Glosario_Arquitectura.md,Informe ejecutivo y trazabilidad ADM\nGT-BIT-001,Bitacora_Reuniones.md,Evidencia,Gestion,Gobierno,v1.0,Borrador,Equipo AE,00_Gestion_Trabajo/Bitacora_Reuniones.md,Informe ejecutivo y trazabilidad ADM\nBMM-MOD-001,Modelo_BMM_MININTER.md,Modelo,BMM,Motivacion,v0.1,Borrador,Arquitecto empresarial,01_BMM_Motivacion/Modelo_BMM_MININTER.md,Informe ejecutivo y trazabilidad ADM\nBMM-PRO-001,Mapa_Problema_Publico.md,Documento,BMM,Motivacion,v0.1,Borrador,Arquitecto de negocio,01_BMM_Motivacion/Mapa_Problema_Publico.md,Informe ejecutivo y trazabilidad ADM\nBMM-TRA-001,Matriz_Trazabilidad_BMM.csv,Matriz,BMM,Motivacion,v0.1,Borrador,Equipo AE,01_BMM_Motivacion/Matriz_Trazabilidad_BMM.csv,Informe ejecutivo y trazabilidad ADM\nMETA-MET-001,Metodo_ADM_Adaptado.md,Documento,Preliminar,Metamodelo,v0.1,Borrador,Arquitecto empresarial,02_Architecture_Metamodel/Metodo_ADM_Adaptado.md,Informe ejecutivo y trazabilidad ADM\nMETA-TAX-001,Taxonomia_Entregables.csv,Catalogo,Preliminar,Metamodelo,v0.1,Borrador,Equipo AE,02_Architecture_Metamodel/Taxonomia_Entregables.csv,Informe ejecutivo y trazabilidad ADM\nCAP-GOB-001,Gobierno_AE.md,Documento,Preliminar,Gobierno,v0.1,Borrador,Arquitecto empresarial,03_Architecture_Capability/Gobierno_AE.md,Informe ejecutivo y trazabilidad ADM\nCAP-RACI-001,Matriz_RACI_AE.csv,Matriz,Preliminar,Gobierno,v0.1,Borrador,Equipo AE,03_Architecture_Capability/Matriz_RACI_AE.csv,Informe ejecutivo y trazabilidad ADM\nLAND-ADD-001,Architecture_Definition_Document_v0.md,Documento,B/C/D,Arquitectura,v0.1,Borrador,Equipo AE,04_Architecture_Landscape/Architecture_Definition_Document_v0.md,Informe ejecutivo y trazabilidad ADM\nB-CAP-001,Catalogo_Capacidades_Negocio.csv,Catalogo,Fase B,Negocio,v0.1,Borrador,Arquitecto de negocio,04_Architecture_Landscape/Catalogo_Capacidades_Negocio.csv,Informe ejecutivo y trazabilidad ADM\nB-PROC-001,Procesos_Criticos_Seguridad.md,Documento,Fase B,Negocio,v0.1,Borrador,Arquitecto de negocio,04_Architecture_Landscape/Procesos_Criticos_Seguridad.md,Informe ejecutivo y trazabilidad ADM\nC-DATA-001,Catalogo_Entidades_Datos.csv,Catalogo,Fase C,Datos,v0.1,Borrador,Arquitecto de datos,04_Architecture_Landscape/Catalogo_Entidades_Datos.csv,Informe ejecutivo y trazabilidad ADM\nC-APP-001,Catalogo_Portafolio_Aplicaciones.csv,Catalogo,Fase C,Aplicaciones,v0.1,Borrador,Arquitecto de aplicaciones,04_Architecture_Landscape/Catalogo_Portafolio_Aplicaciones.csv,Informe ejecutivo y trazabilidad ADM\nD-TECH-001,Catalogo_Portafolio_Tecnologia.csv,Catalogo,Fase D,Tecnologia,v0.1,Borrador,Arquitecto tecnologico,04_Architecture_Landscape/Catalogo_Portafolio_Tecnologia.csv,Informe ejecutivo y trazabilidad ADM\nSTD-CAT-001,Catalogo_Estandares.csv,Catalogo,Transversal,Estandares,v0.1,Borrador,Arquitecto empresarial,05_Standards_Information_Base/Catalogo_Estandares.csv,Informe ejecutivo y trazabilidad ADM\nREF-PLA-001,Plantillas_ADM.md,Referencia,Transversal,Referencia,v0.1,Borrador,Equipo AE,06_Reference_Library/Plantillas_ADM.md,Informe ejecutivo y trazabilidad ADM\nGOV-DEC-001,Decision_Log.csv,Evidencia,G/H,Gobierno,v0.1,Borrador,Architecture Board,07_Governance_Log/Decision_Log.csv,Informe ejecutivo y trazabilidad ADM\nGOV-CMP-001,Compliance_Assessment_Checklist.csv,Checklist,Fase G,Gobierno,v0.1,Borrador,Architecture Board,07_Governance_Log/Compliance_Assessment_Checklist.csv,Informe ejecutivo y trazabilidad ADM\nREQ-REP-001,Repositorio_Requisitos.csv,Catalogo,Requirements,Requisitos,v0.1,Borrador,Analista AE,08_Requirements_Repository/Repositorio_Requisitos.csv,Informe ejecutivo y trazabilidad ADM\nREQ-TRA-001,Matriz_Trazabilidad_Requisitos.csv,Matriz,Requirements,Requisitos,v0.1,Borrador,Analista AE,08_Requirements_Repository/Matriz_Trazabilidad_Requisitos.csv,Informe ejecutivo y trazabilidad ADM\nROAD-WP-001,Work_Packages.csv,Catalogo,Fase E/F,Migracion,v0.1,Borrador,Arquitecto empresarial,09_Roadmap_Migracion/Work_Packages.csv,Informe ejecutivo y trazabilidad ADM\nROAD-MIG-001,Roadmap_Migracion.md,Documento,Fase E/F,Migracion,v0.1,Borrador,Arquitecto empresarial,09_Roadmap_Migracion/Roadmap_Migracion.md,Informe ejecutivo y trazabilidad ADM\nINF-EXE-001,Informe_Ejecutivo.md,Documento,Informe,Informe,v0.1,Borrador,Equipo AE,10_Informe_Ejecutivo/Informe_Ejecutivo.md,Informe ejecutivo y trazabilidad ADM\nINF-TRA-001,Matriz_Trazabilidad_Informe.csv,Matriz,Informe,Trazabilidad,v0.1,Borrador,Equipo AE,10_Informe_Ejecutivo/Matriz_Trazabilidad_Informe.csv,Informe ejecutivo y trazabilidad ADM\n",
+      "snippets": [
+        "Lista todos los componentes, ruta, version, estado, responsable y relacion con informe."
+      ]
+    },
+    {
+      "id": "GT-GLO-001",
+      "name": "Glosario_Arquitectura.md",
+      "path": "00_Gestion_Trabajo/Glosario_Arquitectura.md",
+      "type": "Documento",
+      "admPhase": "Gestion",
+      "domain": "Gobierno",
+      "version": "v1.0",
+      "status": "Borrador",
+      "text": "Glosario de terminos usados en el repositorio e informe.\n# Glosario de Arquitectura\n\n| Termino | Definicion |\n|---|---|\n| BMM | Business Motivation Model usado para motivar la transformacion digital. |\n| ADM | Architecture Development Method de TOGAF. |\n| Building Block | Bloque reutilizable de arquitectura o solucion. |\n| Brecha | Diferencia entre baseline y target que requiere accion. |\n| Work Package | Paquete de trabajo para implementar cambios arquitectonicos. |\n",
+      "snippets": [
+        "Glosario de terminos usados en el repositorio e informe."
+      ]
+    },
+    {
+      "id": "GT-BIT-001",
+      "name": "Bitacora_Reuniones.md",
+      "path": "00_Gestion_Trabajo/Bitacora_Reuniones.md",
+      "type": "Evidencia",
+      "admPhase": "Gestion",
+      "domain": "Gobierno",
+      "version": "v1.0",
+      "status": "Borrador",
+      "text": "Registro de reuniones, acuerdos, pendientes y evidencias.\n# Bitacora de Reuniones\n\n| Fecha | Participantes | Tema | Acuerdos | Pendientes |\n|---|---|---|---|---|\n| 2026-07-03 | Equipo AE | Inicializacion del repositorio | Se crea estructura base y catalogo inicial. | Completar evidencias reales. |\n",
+      "snippets": [
+        "Registro de reuniones, acuerdos, pendientes y evidencias."
+      ]
+    },
+    {
+      "id": "BMM-MOD-001",
+      "name": "Modelo_BMM_MININTER.md",
+      "path": "01_BMM_Motivacion/Modelo_BMM_MININTER.md",
+      "type": "Modelo",
+      "admPhase": "BMM",
+      "domain": "Motivacion",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Influenciadores, assessments, drivers, vision, mision, fines, objetivos, estrategias, tacticas, politicas y reglas.\n# Modelo BMM MININTER\n\n**ID:** BMM-MOD-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nInfluenciadores, assessments, drivers, vision, mision, fines, objetivos, estrategias, tacticas, politicas y reglas.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Influenciadores, assessments, drivers, vision, mision, fines, objetivos, estrategias, tacticas, politicas y reglas."
+      ]
+    },
+    {
+      "id": "BMM-PRO-001",
+      "name": "Mapa_Problema_Publico.md",
+      "path": "01_BMM_Motivacion/Mapa_Problema_Publico.md",
+      "type": "Documento",
+      "admPhase": "BMM",
+      "domain": "Motivacion",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Causas, efectos, actores, restricciones y oportunidades de transformacion digital.\n# Mapa Problema Publico\n\n**ID:** BMM-PRO-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nCausas, efectos, actores, restricciones y oportunidades de transformacion digital.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Causas, efectos, actores, restricciones y oportunidades de transformacion digital."
+      ]
+    },
+    {
+      "id": "BMM-TRA-001",
+      "name": "Matriz_Trazabilidad_BMM.csv",
+      "path": "01_BMM_Motivacion/Matriz_Trazabilidad_BMM.csv",
+      "type": "Matriz",
+      "admPhase": "BMM",
+      "domain": "Motivacion",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Trazabilidad objetivo-estrategia-capacidad-requisito-KPI.\nObjetivo_BMM,Estrategia,Capacidad,Requisito,KPI,Evidencia\nOBJ-SEG-001,Fortalecer prevencion y respuesta,Gestion integrada de incidentes,REQ-SEG-001,Tiempo de respuesta,Pendiente\n",
+      "snippets": [
+        "Trazabilidad objetivo-estrategia-capacidad-requisito-KPI."
+      ]
+    },
+    {
+      "id": "META-MET-001",
+      "name": "Metodo_ADM_Adaptado.md",
+      "path": "02_Architecture_Metamodel/Metodo_ADM_Adaptado.md",
+      "type": "Documento",
+      "admPhase": "Preliminar",
+      "domain": "Metamodelo",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "ADM adaptado, entregables obligatorios, vistas, herramientas y criterios de trazabilidad.\n# Metodo ADM Adaptado\n\n**ID:** META-MET-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nADM adaptado, entregables obligatorios, vistas, herramientas y criterios de trazabilidad.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "ADM adaptado, entregables obligatorios, vistas, herramientas y criterios de trazabilidad."
+      ]
+    },
+    {
+      "id": "META-TAX-001",
+      "name": "Taxonomia_Entregables.csv",
+      "path": "02_Architecture_Metamodel/Taxonomia_Entregables.csv",
+      "type": "Catalogo",
+      "admPhase": "Preliminar",
+      "domain": "Metamodelo",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Tipos de artefactos, entregables, matrices, diagramas, modelos y evidencias.\nTipo,Descripcion,Campos_Minimos,Ejemplo\nCatalogo,Lista controlada de elementos arquitectonicos,\"ID, nombre, descripcion, owner, estado, trazabilidad\",Catalogo de aplicaciones\n",
+      "snippets": [
+        "Tipos de artefactos, entregables, matrices, diagramas, modelos y evidencias."
+      ]
+    },
+    {
+      "id": "CAP-GOB-001",
+      "name": "Gobierno_AE.md",
+      "path": "03_Architecture_Capability/Gobierno_AE.md",
+      "type": "Documento",
+      "admPhase": "Preliminar",
+      "domain": "Gobierno",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Modelo organizacional, Architecture Board, RACI, proceso de gobierno y herramientas.\n# Gobierno AE\n\n**ID:** CAP-GOB-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nModelo organizacional, Architecture Board, RACI, proceso de gobierno y herramientas.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Modelo organizacional, Architecture Board, RACI, proceso de gobierno y herramientas."
+      ]
+    },
+    {
+      "id": "CAP-RACI-001",
+      "name": "Matriz_RACI_AE.csv",
+      "path": "03_Architecture_Capability/Matriz_RACI_AE.csv",
+      "type": "Matriz",
+      "admPhase": "Preliminar",
+      "domain": "Gobierno",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Roles y responsabilidades del equipo de arquitectura.\nActividad,Responsable,Aprobador,Consultado,Informado\nGestionar repositorio AE,Equipo AE,Architecture Board,Docente,Stakeholders\n",
+      "snippets": [
+        "Roles y responsabilidades del equipo de arquitectura."
+      ]
+    },
+    {
+      "id": "LAND-ADD-001",
+      "name": "Architecture_Definition_Document_v0.md",
+      "path": "04_Architecture_Landscape/Architecture_Definition_Document_v0.md",
+      "type": "Documento",
+      "admPhase": "B/C/D",
+      "domain": "Arquitectura",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Arquitecturas baseline, target, brechas, building blocks y decisiones por dominio.\n# Architecture Definition Document v0\n\n**ID:** LAND-ADD-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nArquitecturas baseline, target, brechas, building blocks y decisiones por dominio.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Arquitecturas baseline, target, brechas, building blocks y decisiones por dominio."
+      ]
+    },
+    {
+      "id": "B-CAP-001",
+      "name": "Catalogo_Capacidades_Negocio.csv",
+      "path": "04_Architecture_Landscape/Catalogo_Capacidades_Negocio.csv",
+      "type": "Catalogo",
+      "admPhase": "Fase B",
+      "domain": "Negocio",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Capacidades estrategicas, operativas y soporte con owner, madurez y trazabilidad.\nID,Capacidad,Descripcion,Owner,Madurez_Actual,Madurez_Objetivo,Trazabilidad\nCAP-SEG-001,Gestion integrada de incidentes,\"Coordinar registro, priorizacion y atencion de incidentes\",Gerencia de Seguridad,2,4,REQ-SEG-001\n",
+      "snippets": [
+        "Capacidades estrategicas, operativas y soporte con owner, madurez y trazabilidad."
+      ]
+    },
+    {
+      "id": "B-PROC-001",
+      "name": "Procesos_Criticos_Seguridad.md",
+      "path": "04_Architecture_Landscape/Procesos_Criticos_Seguridad.md",
+      "type": "Documento",
+      "admPhase": "Fase B",
+      "domain": "Negocio",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Procesos As-Is y To-Be para seguridad ciudadana.\n# Procesos Criticos Seguridad\n\n**ID:** B-PROC-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nProcesos As-Is y To-Be para seguridad ciudadana.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Procesos As-Is y To-Be para seguridad ciudadana."
+      ]
+    },
+    {
+      "id": "C-DATA-001",
+      "name": "Catalogo_Entidades_Datos.csv",
+      "path": "04_Architecture_Landscape/Catalogo_Entidades_Datos.csv",
+      "type": "Catalogo",
+      "admPhase": "Fase C",
+      "domain": "Datos",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Entidades de datos, atributos, propietarios, calidad, seguridad y ciclo de vida.\nID,Entidad,Descripcion,Owner,Clasificacion,Calidad,Trazabilidad\nDAT-INC-001,Incidente,Evento de inseguridad reportado o detectado,Oficina de Datos,Sensible,Pendiente,REQ-DAT-001\n",
+      "snippets": [
+        "Entidades de datos, atributos, propietarios, calidad, seguridad y ciclo de vida."
+      ]
+    },
+    {
+      "id": "C-APP-001",
+      "name": "Catalogo_Portafolio_Aplicaciones.csv",
+      "path": "04_Architecture_Landscape/Catalogo_Portafolio_Aplicaciones.csv",
+      "type": "Catalogo",
+      "admPhase": "Fase C",
+      "domain": "Aplicaciones",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Aplicaciones, owner, criticidad, estado, tecnologia e interfaces.\nID,Aplicacion,Owner,Criticidad,Estado,Tecnologia,Interfaces\nAPP-SEG-001,Plataforma de alertas,TI,Alta,Objetivo,Web/API,API incidentes\n",
+      "snippets": [
+        "Aplicaciones, owner, criticidad, estado, tecnologia e interfaces."
+      ]
+    },
+    {
+      "id": "D-TECH-001",
+      "name": "Catalogo_Portafolio_Tecnologia.csv",
+      "path": "04_Architecture_Landscape/Catalogo_Portafolio_Tecnologia.csv",
+      "type": "Catalogo",
+      "admPhase": "Fase D",
+      "domain": "Tecnologia",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Componentes tecnologicos, ciclo de vida, ambientes, ubicaciones y estandares.\nID,Componente,Tipo,Estado,Ciclo_Vida,Ubicacion,Relacion\nTEC-INT-001,API Gateway,Integracion,Objetivo,Vigente,Nube,APP-SEG-001\n",
+      "snippets": [
+        "Componentes tecnologicos, ciclo de vida, ambientes, ubicaciones y estandares."
+      ]
+    },
+    {
+      "id": "STD-CAT-001",
+      "name": "Catalogo_Estandares.csv",
+      "path": "05_Standards_Information_Base/Catalogo_Estandares.csv",
+      "type": "Catalogo",
+      "admPhase": "Transversal",
+      "domain": "Estandares",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Estandares regulatorios, organizacionales, seguridad, datos, aplicaciones y tecnologia.\nID,Estandar,Dominio,Estado,Aplicabilidad,Fuente\nSTD-API-001,API REST segura,Aplicaciones,Propuesto,Integraciones entre sistemas,Buenas practicas\n",
+      "snippets": [
+        "Estandares regulatorios, organizacionales, seguridad, datos, aplicaciones y tecnologia."
+      ]
+    },
+    {
+      "id": "REF-PLA-001",
+      "name": "Plantillas_ADM.md",
+      "path": "06_Reference_Library/Plantillas_ADM.md",
+      "type": "Referencia",
+      "admPhase": "Transversal",
+      "domain": "Referencia",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Plantillas, patrones y guias reutilizables para artefactos ADM.\n# Plantillas ADM\n\n**ID:** REF-PLA-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nPlantillas, patrones y guias reutilizables para artefactos ADM.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Plantillas, patrones y guias reutilizables para artefactos ADM."
+      ]
+    },
+    {
+      "id": "GOV-DEC-001",
+      "name": "Decision_Log.csv",
+      "path": "07_Governance_Log/Decision_Log.csv",
+      "type": "Evidencia",
+      "admPhase": "G/H",
+      "domain": "Gobierno",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Registro de decisiones significativas, razones, impacto y estado.\nID,Decision,Racional,Impacto,Estado,Fecha,Responsable\nDEC-001,Separar repo documental y repo de aplicacion,Evitar mezclar codigo con evidencias,Alta,Aprobado,2026-07-03,Equipo AE\n",
+      "snippets": [
+        "Registro de decisiones significativas, razones, impacto y estado."
+      ]
+    },
+    {
+      "id": "GOV-CMP-001",
+      "name": "Compliance_Assessment_Checklist.csv",
+      "path": "07_Governance_Log/Compliance_Assessment_Checklist.csv",
+      "type": "Checklist",
+      "admPhase": "Fase G",
+      "domain": "Gobierno",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Evaluaciones de conformidad arquitectonica por proyecto.\nID,Criterio,Cumple,Evidencia,Observacion\nCMP-001,Cada componente tiene metadatos minimos,Parcial,_system/catalog/components.json,Completar responsables finales\n",
+      "snippets": [
+        "Evaluaciones de conformidad arquitectonica por proyecto."
+      ]
+    },
+    {
+      "id": "REQ-REP-001",
+      "name": "Repositorio_Requisitos.csv",
+      "path": "08_Requirements_Repository/Repositorio_Requisitos.csv",
+      "type": "Catalogo",
+      "admPhase": "Requirements",
+      "domain": "Requisitos",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Requisitos funcionales/no funcionales, prioridad, estado, fuente, fase e impacto.\nID,Requisito,Tipo,Prioridad,Estado,Fuente,Fase_ADM,Impacto\nREQ-SEG-001,La arquitectura debe permitir registrar y consultar incidentes de seguridad ciudadana.,Funcional,Alta,Borrador,BMM,B/C,\"Procesos, datos y aplicaciones\"\n",
+      "snippets": [
+        "Requisitos funcionales/no funcionales, prioridad, estado, fuente, fase e impacto."
+      ]
+    },
+    {
+      "id": "REQ-TRA-001",
+      "name": "Matriz_Trazabilidad_Requisitos.csv",
+      "path": "08_Requirements_Repository/Matriz_Trazabilidad_Requisitos.csv",
+      "type": "Matriz",
+      "admPhase": "Requirements",
+      "domain": "Requisitos",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Trazabilidad BMM-requisito-arquitectura-brecha-work package-KPI.\nDriver_BMM,Requisito,Artefacto,Brecha,Work_Package,KPI\nDRV-SEG-001,REQ-SEG-001,LAND-ADD-001,GAP-SEG-001,WP-SEG-001,Tiempo de respuesta\n",
+      "snippets": [
+        "Trazabilidad BMM-requisito-arquitectura-brecha-work package-KPI."
+      ]
+    },
+    {
+      "id": "ROAD-WP-001",
+      "name": "Work_Packages.csv",
+      "path": "09_Roadmap_Migracion/Work_Packages.csv",
+      "type": "Catalogo",
+      "admPhase": "Fase E/F",
+      "domain": "Migracion",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Paquetes de trabajo, building blocks, actividades, dependencias, riesgos y valor.\nID,Nombre,Descripcion,Building_Blocks,Dependencias,Riesgo,Valor\nWP-SEG-001,Piloto de alertas integradas,Implementar piloto de registro y atencion de incidentes,APP-SEG-001; TEC-INT-001,REQ-SEG-001,Medio,Alto\n",
+      "snippets": [
+        "Paquetes de trabajo, building blocks, actividades, dependencias, riesgos y valor."
+      ]
+    },
+    {
+      "id": "ROAD-MIG-001",
+      "name": "Roadmap_Migracion.md",
+      "path": "09_Roadmap_Migracion/Roadmap_Migracion.md",
+      "type": "Documento",
+      "admPhase": "Fase E/F",
+      "domain": "Migracion",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Roadmap, arquitecturas de transicion, oleadas, dependencias y prioridades.\n# Roadmap Migracion\n\n**ID:** ROAD-MIG-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nRoadmap, arquitecturas de transicion, oleadas, dependencias y prioridades.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Roadmap, arquitecturas de transicion, oleadas, dependencias y prioridades."
+      ]
+    },
+    {
+      "id": "INF-EXE-001",
+      "name": "Informe_Ejecutivo.md",
+      "path": "10_Informe_Ejecutivo/Informe_Ejecutivo.md",
+      "type": "Documento",
+      "admPhase": "Informe",
+      "domain": "Informe",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Informe ejecutivo alimentado desde componentes trazables del repositorio.\n# Informe Ejecutivo\n\n**ID:** INF-EXE-001  \n**Version:** v0.1  \n**Estado:** Borrador  \n**Responsable:** Equipo AE  \n**Fecha:** 2026-07-03\n\n## Proposito\n\nInforme ejecutivo alimentado desde componentes trazables del repositorio.\n\n## Contenido esperado\n\n- Contexto y alcance del componente.\n- Relacion con BMM, ADM, requisitos, brechas, decisiones o informe ejecutivo.\n- Evidencias o fuentes utilizadas.\n- Lectura ejecutiva para revision del docente.\n\n## Trazabilidad\n\nCompletar los codigos de requisitos, objetivos, brechas, work packages, KPIs o secciones del informe relacionadas.\n\n## Control de cambios\n\n| Version | Cambio | Responsable | Fecha |\n|---|---|---|---|\n| v0.1 | Estructura inicial del componente. | Equipo AE | 2026-07-03 |\n",
+      "snippets": [
+        "Informe ejecutivo alimentado desde componentes trazables del repositorio."
+      ]
+    },
+    {
+      "id": "INF-TRA-001",
+      "name": "Matriz_Trazabilidad_Informe.csv",
+      "path": "10_Informe_Ejecutivo/Matriz_Trazabilidad_Informe.csv",
+      "type": "Matriz",
+      "admPhase": "Informe",
+      "domain": "Trazabilidad",
+      "version": "v0.1",
+      "status": "Borrador",
+      "text": "Relacion entre secciones, figuras, tablas del informe y componentes fuente.\nSeccion_Informe,Figura_Tabla,Componente_Fuente,Version,Ruta\nArquitectura objetivo,Figura 1,LAND-ADD-001,v0.1,04_Architecture_Landscape/Architecture_Definition_Document_v0.md\n",
+      "snippets": [
+        "Relacion entre secciones, figuras, tablas del informe y componentes fuente."
+      ]
+    }
+  ]
+}

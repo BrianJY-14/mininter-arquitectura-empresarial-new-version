@@ -1,0 +1,2 @@
+Tipo,Descripcion,Campos_Minimos,Ejemplo
+Catalogo,Lista controlada de elementos arquitectonicos,"ID, nombre, descripcion, owner, estado, trazabilidad",Catalogo de aplicaciones

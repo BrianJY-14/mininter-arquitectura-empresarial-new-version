@@ -1,0 +1,2 @@
+ID,Criterio,Cumple,Evidencia,Observacion
+CMP-001,Cada componente tiene metadatos minimos,Parcial,_system/catalog/components.json,Completar responsables finales

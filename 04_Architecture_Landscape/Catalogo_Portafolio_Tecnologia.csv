@@ -1,0 +1,2 @@
+ID,Componente,Tipo,Estado,Ciclo_Vida,Ubicacion,Relacion
+TEC-INT-001,API Gateway,Integracion,Objetivo,Vigente,Nube,APP-SEG-001
