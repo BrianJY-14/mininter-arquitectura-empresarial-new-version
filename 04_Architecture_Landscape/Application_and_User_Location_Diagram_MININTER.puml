@@ -1,0 +1,41 @@
+@startuml Application_and_User_Location_Diagram_MININTER
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+title Application and User Location Diagram — AE Federada MININTER (Fase C)
+
+rectangle "Sede Central MININTER (Lima)" as L1 {
+  actor "Alta Dirección · DGCS · OGTIC/DGIS · EA Function" as u1
+  component "MAET (motor analítico)" as a_maet
+  component "Data Lake federado" as a_lake
+  component "Dashboards de rectoría" as a_dash
+  component "Repository AE" as a_repo
+}
+rectangle "PCM / SEGDI (nacional)" as L2 {
+  component "PIDE — Interoperabilidad" as a_pide
+}
+rectangle "Entidades adscritas (PNP · Migraciones · SUCAMEC · INBP)" as L3 {
+  actor "Enlaces / Liaisons" as u3
+  component "Sistemas fuente (SIDPOL, etc.)" as a_src
+}
+rectangle "Regiones / CORE-SEC" as L4 {
+  actor "Coordinadores regionales" as u4
+  component "Dashboards (web)" as a_dashr
+  component "Reportes SINASEC" as a_repsi
+}
+rectangle "Municipios / Gobiernos locales" as L5 {
+  actor "Gerencias de Seg. Ciudadana" as u5
+  component "Dashboards (web)" as a_dashm
+}
+rectangle "Ciudadanía (backlog v1)" as L6 {
+  component "Portal datos abiertos (backlog)" as a_open
+}
+a_src --> a_pide : provee (vía PIDE)
+a_pide --> a_lake : ingesta
+a_lake --> a_maet : alimenta
+a_maet --> a_dash : genera
+a_dash --> a_dashr : publica
+a_dash --> a_dashm : publica
+a_maet --> a_repsi : genera
+a_dash --> a_open : publica (backlog)
+@enduml

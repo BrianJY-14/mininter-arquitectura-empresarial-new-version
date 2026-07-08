@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Proceso de Rectoría - Fase B" id="id-bp-rectoria" version="4.9.0">
+  <folder name="Business" id="f-1" type="business">
+    <element xsi:type="archimate:BusinessProcess" name="1. Captar e integrar información (vía PIDE)" id="P1" documentation="Capacidad C4"/>
+    <element xsi:type="archimate:BusinessProcess" name="2. Procesar y sistematizar" id="P2" documentation="Capacidad C3"/>
+    <element xsi:type="archimate:BusinessProcess" name="3. Analizar territorio / zonas de riesgo (MAET)" id="P3" documentation="Capacidad C2"/>
+    <element xsi:type="archimate:BusinessProcess" name="4. Formular y priorizar política y planes" id="P4" documentation="Capacidad C1"/>
+    <element xsi:type="archimate:BusinessProcess" name="5. Coordinar niveles (SINASEC)" id="P5" documentation="Capacidad C5"/>
+    <element xsi:type="archimate:BusinessProcess" name="6. Ejecutar operación (adscritas · autonomía)" id="P6" documentation="Capacidad —"/>
+    <element xsi:type="archimate:BusinessProcess" name="7. Monitorear y reportar (SINASEC)" id="P7" documentation="Capacidad C5"/>
+    <element xsi:type="archimate:BusinessProcess" name="8. Evaluar impacto y retroalimentar" id="P8" documentation="Capacidad C1"/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:TriggeringRelationship" id="t0" source="P1" target="P2"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="t1" source="P2" target="P3"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="t2" source="P3" target="P4"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="t3" source="P4" target="P5"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="t4" source="P5" target="P6"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="t5" source="P6" target="P7"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="t6" source="P7" target="P8"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="t7" source="P8" target="P4"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Business Process Rectoría" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-P1" archimateElement="P1">
+        <bounds x="20" y="66" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-P1" target="do-P2" archimateRelationship="t0"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P2" archimateElement="P2" targetConnections="conn-0">
+        <bounds x="328" y="66" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-P2" target="do-P3" archimateRelationship="t1"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P3" archimateElement="P3" targetConnections="conn-1">
+        <bounds x="637" y="66" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-P3" target="do-P4" archimateRelationship="t2"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P4" archimateElement="P4" targetConnections="conn-2 conn-7">
+        <bounds x="946" y="66" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-P4" target="do-P5" archimateRelationship="t3"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P5" archimateElement="P5" targetConnections="conn-3">
+        <bounds x="1255" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-P5" target="do-P6" archimateRelationship="t4"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P6" archimateElement="P6" targetConnections="conn-4">
+        <bounds x="1564" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-P6" target="do-P7" archimateRelationship="t5"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P7" archimateElement="P7" targetConnections="conn-5">
+        <bounds x="1873" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-P7" target="do-P8" archimateRelationship="t6"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P8" archimateElement="P8" targetConnections="conn-6">
+        <bounds x="2182" y="66" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-P8" target="do-P4" archimateRelationship="t7"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

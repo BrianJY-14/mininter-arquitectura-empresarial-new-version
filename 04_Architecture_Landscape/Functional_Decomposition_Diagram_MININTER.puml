@@ -1,0 +1,33 @@
+@startwbs
+' Functional Decomposition Diagram (L1/L2) - AE Federada MININTER (Fase B)
+' Descomposicion jerarquica/estructural (WBS), no secuencial. [+] = descomponible en L3.
+' D5 y D6 alinean con las capacidades C5 (Coordinacion SINASEC) y C6 (Transparencia) del Business Footprint.
+* AE Federada MININTER\nServicio de Inteligencia Estratégica Territorial (TO-BE)
+** D1 · Rectoría y Formulación de Política
+*** D11 Diseño de políticas y planes [+]
+*** D12 Priorización territorial
+*** D13 Evaluación de impacto [+]
+** D2 · Inteligencia Analítica Territorial
+*** D21 Cálculo de zonas de riesgo
+*** D22 Detección de patrones
+*** D23 Escenarios de priorización
+*** D24 Indicadores y series
+** D3 · Gestión del Conocimiento
+*** D31 Recopilación (M01.03.01.01)
+*** D32 Sistematización (M01.03.01.02)
+*** D33 Herramientas analíticas (M01.03.01.03)
+** D4 · Integración e Interoperabilidad
+*** D41 Ingesta y ETL
+*** D42 Servicios PIDE / APIs
+*** D43 Data lake federado
+** D5 · Coordinación SINASEC  (nuevo · C5 Footprint)
+*** D51 Articulación multinivel (CORESEC / COPROSEC / CODISEC)
+*** D52 Reportes SINASEC
+** D6 · Transparencia y Servicio al Ciudadano  (nuevo · C6 Footprint)
+*** D61 Datos abiertos agregados
+*** D62 Dashboards públicos
+** D7 · Gobernanza, Datos y Seguridad
+*** D71 Gobierno de datos
+*** D72 Protección de datos (EIPD)
+*** D73 Seguridad (SGSI / CSIRT)
+@endwbs

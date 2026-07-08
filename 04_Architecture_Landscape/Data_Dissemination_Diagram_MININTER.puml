@@ -1,0 +1,76 @@
+@startuml Data_Dissemination_Diagram_MININTER
+' Data Dissemination Diagram — AE Federada MININTER · Fase C (TOGAF)
+' Componente fuente -> servicio de integración (PIDE) -> componente consumidor; datos dentro de cada bloque.
+title Data Dissemination Diagram — AE Federada MININTER · Fase C (TOGAF)
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultTextAlignment center
+skinparam rectangle{ roundCorner 10 }
+
+rectangle "**Sistemas Fuente (adscritas y externas)**\n//PNP/SIDPOL · Migraciones · SUCAMEC · INBP · INEI · GL//" as SRC #ECECEC {
+  card "IncidenteDelictivo" as SRC1
+  card "DenunciaCiudadana" as SRC2
+  card "EventoVideovigilancia (agregado)" as SRC3
+  card "SnapshotCapacidadPNP (agregado)" as SRC4
+  card "VariableSociodemográfica" as SRC5
+  card "Agregados sectoriales (Emergencia/Migración/Armas)" as SRC6
+}
+rectangle "**PIDE — Servicio de Interoperabilidad**\n//Bus de servicios · intercambio gobernado//" as PIDE #FAD9A6 {
+  card "FuenteDatosExterna" as PIDE1
+  card "AcuerdoInteroperabilidad" as PIDE2
+  card "ServicioInteroperabilidad" as PIDE3
+}
+rectangle "**Recepción Operativa + Data Lake Gobernado**\n//System of Record interno · calidad/linaje//" as LAKE #EAF1FB {
+  card "IncidenteDelictivo (normalizado)" as LAKE1
+  card "DenunciaCiudadana (normalizada)" as LAKE2
+  card "EventoVideovigilancia (agregado)" as LAKE3
+}
+rectangle "**Gestión Normativa (BDGN)**\n//System of Record normativo//" as BDGN #E7EEF7 {
+  card "PolíticaSeguridadCiudadana" as BDGN1
+  card "ProgramaSeguridad · MetaPolítica" as BDGN2
+  card "IndicadorPolítica" as BDGN3
+  card "EvaluaciónPolítica" as BDGN4
+}
+rectangle "**Contexto Territorial y Sociodemográfico**\n//System of Record geoespacial//" as CTX #EAF1FB {
+  card "UnidadTerritorial · LímiteGeográfico" as CTX1
+  card "InfraestructuraSeguridad" as CTX2
+  card "PeriodoEstadístico · MediciónTerritorial" as CTX3
+}
+rectangle "**Motor de Analítica Estratégica (MAET) + DWAS**\n//Crea entidades analíticas derivadas//" as MAET #FDF3E7 {
+  card "ZonaRiesgoTerritorial" as MAET1
+  card "PatrónTerritorialIncidencia" as MAET2
+  card "EscenarioPriorización" as MAET3
+  card "ValorIndicadorSeguridad · SerieHistórica" as MAET4
+}
+rectangle "**Consumidores / Productos de Información**\n//Rectoría · SINASEC · ciudadanía//" as CONS #E3EFE3 {
+  card "DiagnósticoTerritorialSeguridad" as CONS1
+  card "ReporteSeguimientoSINASEC" as CONS2
+  card "Dashboard / Mapa de calor" as CONS3
+  card "AlertaCiudadana <<backlog v1>>" as CONS4
+  card "DatosAbiertosAgregados <<backlog v1>>" as CONS5
+}
+rectangle "**Gobierno de Datos (transversal)**\n//Calidad · linaje · protección (EIPD)//" as GOB #EAF3EA {
+  card "OficialDatosPersonales · BancoDatosPersonales" as GOB1
+  card "BitácoraAuditoria" as GOB2
+  card "Reglas: zonas-no-personas · minimización" as GOB3
+}
+
+SRC  --> PIDE : expone / publica (servicios)
+PIDE --> LAKE : C/R · ingesta (Incidente, Denuncia, Evento)
+BDGN --> MAET : R · políticas e indicadores
+CTX  --> MAET : R · contexto territorial
+LAKE --> MAET : consolida / R (datos refinados)
+MAET --> CONS : R -> Diagnóstico, Escenario, Dashboard
+MAET --> PIDE : expone indicadores agregados
+PIDE --> CONS : publica ReporteSINASEC (municipios/regiones)
+MAET ..> CONS : C · AlertaCiudadana / DatosAbiertos (backlog v1)
+GOB  --> LAKE : gobierna (calidad, linaje)
+GOB  --> MAET : gobierna (protección, EIPD)
+
+legend bottom
+  Fuente · Integración (PIDE) · Repositorio gobernado · Analítico (deriva) · Consumidor/Producto · Gobierno de datos
+  SoR = System of Record.  Flujos punteados = backlog v1 (canal ciudadano).
+  Restricciones: zonas-no-personas (DS 115-2025) · geolocalización = dato personal, minimización (Ley 29733 / DS 016-2024) · publicación agregada (Ley 27806).
+endlegend
+@enduml

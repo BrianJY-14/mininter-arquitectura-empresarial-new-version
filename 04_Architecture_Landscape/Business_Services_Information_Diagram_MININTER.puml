@@ -1,0 +1,108 @@
+@startuml Business_Services_Information_Diagram_MININTER
+' Business Services and Information Diagram - AE Federada MININTER (Fase B)
+' Notación consistente con B2 §3.1: los 5 servicios con contrato son servicios (elipses/usecase);
+' solo las entidades de información puras son rectángulos.
+title Business Services and Information Diagram — AE Federada MININTER (Fase B)
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultTextAlignment center
+skinparam ArrowColor #555555
+skinparam actorStyle awesome
+skinparam rectangle { BackgroundColor #EAF1FB BorderColor #1F4E79 FontColor #1F3A5F }
+skinparam usecase  { BackgroundColor #FDF3E7 BorderColor #C77F0A FontColor #7A4E06 }
+skinparam note     { BackgroundColor #FFF9E6 BorderColor #B0A160 }
+
+' ===== Actores =====
+actor "Entidades adscritas\n/ fuentes (vía PIDE)" as FUENTES
+actor "DGCS / ONASC\n(opera)" as DGCS
+actor "EA Function\n(motor analítico)" as EAF
+actor "DGIS\n(gobierna, accountable)" as DGIS
+actor "Alta Dirección /\nComité Gob. AE" as ALTA
+actor "DGSC / SINASEC" as SINASEC
+actor "Municipios y regiones" as MUNI
+actor "Ciudadanía" as CIUD
+
+' ===== Información de entrada (entidades puras = rectángulos) =====
+rectangle "Información de entrada (entidades)" as IN #F4F8FE {
+  rectangle "IncidenteDelictivo /\nDenunciaCiudadana" as I1
+  rectangle "EventoVideovigilancia\n(agregado)" as I2
+  rectangle "UnidadTerritorial /\nVar. sociodemográfica" as I3
+  rectangle "SnapshotCapacidadPNP\n(agregado)" as I4
+  rectangle "Indicadores / series\nhistóricas" as I5
+}
+
+' ===== Servicio de negocio principal / agrupador =====
+usecase "Inteligencia Estratégica\nTerritorial\n(servicio principal)" as CORE #FAD9A6
+
+' ===== Entidades de información analítica (rectángulos) =====
+rectangle "PatrónTerritorialIncidencia\n(entidad)" as DPAT
+rectangle "IndicadorSeguridad\n(entidad)" as DIND
+
+' ===== Servicios de negocio entregados (B2 §3.1) = usecase =====
+rectangle "Servicios de negocio entregados (B2 §3.1)" as SVC #FFF7EE {
+  usecase "DiagnósticoTerritorialSeguridad" as SDIAG
+  usecase "ZonaRiesgoTerritorial" as SZONA
+  usecase "EscenarioPriorización" as SESC
+  usecase "ReporteSeguimientoSINASEC" as SREP
+  usecase "AlertaCiudadana (acotada)" as SALERT
+  usecase "Dashboard / Mapa de calor" as SDASH
+}
+
+' ===== Servicios de soporte / gobierno =====
+usecase "Gobierno de Datos\n(calidad, linaje, protección)" as GOV #E3EFE3
+usecase "Interoperabilidad\ngobernada (PIDE)" as PIDE #E3EFE3
+
+' ===== Relaciones =====
+FUENTES --> IN : provee
+PIDE --> IN : gobierna
+IN --> CORE : usa / consume
+DGCS --> CORE : opera
+EAF --> CORE : opera (motor analítico)
+
+CORE --> DPAT : genera
+CORE --> DIND : genera
+CORE --> SVC : realiza / provee
+
+DPAT --> SDIAG : usa
+DPAT --> SESC : usa
+DIND --> SREP : usa
+DIND --> SDASH : usa
+
+SDIAG --> ALTA : informa
+SESC --> ALTA : informa
+SZONA --> SINASEC : provee
+SREP --> MUNI : informa
+SALERT --> CIUD : publica
+SDASH --> ALTA : informa
+SDASH --> SINASEC : informa
+
+GOV --> CORE : valida / gobierna
+DGIS --> GOV : gobierna
+
+note bottom of CORE
+  Restricciones de uso de la información
+  • Zonas, no personas (DS 115-2025-PCM)
+  • Solo publicación agregada y anonimizada
+    (Ley 27806; Ley 29733 / DS 016-2024-JUS)
+  • No sustituye decisiones operativas de la PNP
+end note
+
+note bottom of SVC
+  Proveedores de servicio (B2 §3.1)
+  • DiagnósticoTerritorial = DGCS/ONASC
+  • ZonaRiesgo y AlertaCiudadana = EA Function (motor analítico)
+  • EscenarioPriorización = DGCS + EA Function
+  • ReporteSINASEC = DGSC
+end note
+
+legend bottom
+  Leyenda de notación
+  |= Símbolo |= Significado |
+  | Actor | Actor / rol de negocio |
+  | Rectángulo azul | Entidad de información |
+  | Elipse naranja | Servicio de negocio |
+  | Elipse verde | Servicio de soporte / gobierno |
+endlegend
+
+@enduml

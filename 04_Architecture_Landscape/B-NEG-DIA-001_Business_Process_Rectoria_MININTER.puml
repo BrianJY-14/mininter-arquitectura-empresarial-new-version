@@ -1,0 +1,15 @@
+@startuml B-NEG-DIA-001_Business_Process_Rectoria_MININTER
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+title Business Process — Ciclo de rectoría basada en evidencia (Fase B)
+start
+:1. Captar e integrar información (vía PIDE) [C4];
+:2. Procesar y sistematizar [C3];
+:3. Analizar territorio / zonas de riesgo (MAET) [C2];
+:4. Formular y priorizar política y planes [C1];
+:5. Coordinar niveles (SINASEC) [C5];
+:6. Ejecutar operación (adscritas · autonomía) [—];
+:7. Monitorear y reportar (SINASEC) [C5];
+:8. Evaluar impacto y retroalimentar [C1];
+stop
+@enduml

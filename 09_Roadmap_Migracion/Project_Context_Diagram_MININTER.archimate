@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Project Context - Fase E" id="id-projctx" version="4.9.0">
+  <folder name="Implementation &amp; Migration" id="f-1" type="implementation_migration">
+    <element xsi:type="archimate:WorkPackage" name="Programa: Plataforma de Inteligencia Estratégica Territorial (AE Federada)" id="PRJ" documentation="Programa de implementación"/>
+  </folder>
+  <folder name="Motivation" id="f-2" type="motivation">
+    <element xsi:type="archimate:Principle" name="Principios de Arquitectura (PP-2)" id="p1" documentation="Insumo"/>
+    <element xsi:type="archimate:Requirement" name="Requisitos B2 (RF/RNF/RL)" id="p2" documentation="Insumo"/>
+    <element xsi:type="archimate:Constraint" name="Restricciones legales (DS 115 · Ley 29733)" id="p3" documentation="Insumo"/>
+    <element xsi:type="archimate:Driver" name="Drivers PP-1 / PGD 2025-2028" id="p4" documentation="Insumo"/>
+    <element xsi:type="archimate:Outcome" name="Diagnósticos territoriales" id="o1" documentation="Resultado esperado"/>
+    <element xsi:type="archimate:Outcome" name="Zonas de riesgo priorizadas" id="o2" documentation="Resultado esperado"/>
+    <element xsi:type="archimate:Outcome" name="Reportes de seguimiento SINASEC" id="o3" documentation="Resultado esperado"/>
+    <element xsi:type="archimate:Outcome" name="Dashboards de rectoría" id="o4" documentation="Resultado esperado"/>
+    <element xsi:type="archimate:Outcome" name="KPIs de seguridad 2028" id="o5" documentation="Resultado esperado"/>
+    <element xsi:type="archimate:Stakeholder" name="Alta Dirección / Comité" id="k1" documentation="Stakeholder / dependencia"/>
+    <element xsi:type="archimate:Stakeholder" name="DGCS / ONASC" id="k2" documentation="Stakeholder / dependencia"/>
+    <element xsi:type="archimate:Stakeholder" name="Entidades adscritas / PIDE" id="k3" documentation="Stakeholder / dependencia"/>
+    <element xsi:type="archimate:Stakeholder" name="PCM / SEGDI" id="k4" documentation="Stakeholder / dependencia"/>
+    <element xsi:type="archimate:Stakeholder" name="MEF / DGPP" id="k5" documentation="Stakeholder / dependencia"/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:AssociationRelationship" id="pin0" source="p1" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pin1" source="p2" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pin2" source="p3" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pin3" source="p4" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pout0" source="PRJ" target="o1"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pout1" source="PRJ" target="o2"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pout2" source="PRJ" target="o3"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pout3" source="PRJ" target="o4"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pout4" source="PRJ" target="o5"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pstk0" source="k1" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pstk1" source="k2" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pstk2" source="k3" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pstk3" source="k4" target="PRJ"/>
+    <element xsi:type="archimate:AssociationRelationship" id="pstk4" source="k5" target="PRJ"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Project Context" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-PRJ" archimateElement="PRJ" targetConnections="conn-0 conn-1 conn-2 conn-3 conn-9 conn-10 conn-11 conn-12 conn-13">
+        <bounds x="328" y="408" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-PRJ" target="do-o1" archimateRelationship="pout0"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-PRJ" target="do-o2" archimateRelationship="pout1"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-PRJ" target="do-o3" archimateRelationship="pout2"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-PRJ" target="do-o4" archimateRelationship="pout3"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-PRJ" target="do-o5" archimateRelationship="pout4"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-p1" archimateElement="p1">
+        <bounds x="20" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-p1" target="do-PRJ" archimateRelationship="pin0"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-p2" archimateElement="p2">
+        <bounds x="20" y="117" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-p2" target="do-PRJ" archimateRelationship="pin1"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-p3" archimateElement="p3">
+        <bounds x="20" y="214" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-p3" target="do-PRJ" archimateRelationship="pin2"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-p4" archimateElement="p4">
+        <bounds x="20" y="311" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-p4" target="do-PRJ" archimateRelationship="pin3"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-o1" archimateElement="o1" targetConnections="conn-4">
+        <bounds x="637" y="214" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-o2" archimateElement="o2" targetConnections="conn-5">
+        <bounds x="637" y="311" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-o3" archimateElement="o3" targetConnections="conn-6">
+        <bounds x="637" y="408" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-o4" archimateElement="o4" targetConnections="conn-7">
+        <bounds x="637" y="505" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-o5" archimateElement="o5" targetConnections="conn-8">
+        <bounds x="637" y="602" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-k1" archimateElement="k1">
+        <bounds x="20" y="408" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-k1" target="do-PRJ" archimateRelationship="pstk0"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-k2" archimateElement="k2">
+        <bounds x="58" y="505" width="152" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-k2" target="do-PRJ" archimateRelationship="pstk1"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-k3" archimateElement="k3">
+        <bounds x="20" y="602" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-k3" target="do-PRJ" archimateRelationship="pstk2"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-k4" archimateElement="k4">
+        <bounds x="62" y="699" width="144" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-k4" target="do-PRJ" archimateRelationship="pstk3"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-k5" archimateElement="k5">
+        <bounds x="66" y="796" width="136" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-k5" target="do-PRJ" archimateRelationship="pstk4"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

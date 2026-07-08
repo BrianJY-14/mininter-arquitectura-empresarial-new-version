@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Data Lifecycle - Fase C" id="id-datalifecycle" version="4.9.0">
+  <folder name="Application" id="f-1" type="application">
+    <element xsi:type="archimate:ApplicationFunction" name="1. Captura (fuente vía PIDE)" id="S1" documentation="Etapa del ciclo de vida del dato"/>
+    <element xsi:type="archimate:ApplicationFunction" name="2. Validación y anonimización" id="S2" documentation="Etapa del ciclo de vida del dato"/>
+    <element xsi:type="archimate:ApplicationFunction" name="3. Almacenamiento (Data Lake · clasificado)" id="S3" documentation="Etapa del ciclo de vida del dato"/>
+    <element xsi:type="archimate:ApplicationFunction" name="4. Uso analítico (MAET · agregación)" id="S4" documentation="Etapa del ciclo de vida del dato"/>
+    <element xsi:type="archimate:ApplicationFunction" name="5. Publicación agregada" id="S5" documentation="Etapa del ciclo de vida del dato"/>
+    <element xsi:type="archimate:ApplicationFunction" name="6. Archivo / retención" id="S6" documentation="Etapa del ciclo de vida del dato"/>
+    <element xsi:type="archimate:ApplicationFunction" name="7. Depuración / eliminación" id="S7" documentation="Etapa del ciclo de vida del dato"/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:TriggeringRelationship" id="dl0" source="S1" target="S2"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="dl1" source="S2" target="S3"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="dl2" source="S3" target="S4"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="dl3" source="S4" target="S5"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="dl4" source="S5" target="S6"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="dl5" source="S6" target="S7"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Data Lifecycle" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-S1" archimateElement="S1">
+        <bounds x="20" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-S1" target="do-S2" archimateRelationship="dl0"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S2" archimateElement="S2" targetConnections="conn-0">
+        <bounds x="328" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-S2" target="do-S3" archimateRelationship="dl1"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S3" archimateElement="S3" targetConnections="conn-1">
+        <bounds x="637" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-S3" target="do-S4" archimateRelationship="dl2"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S4" archimateElement="S4" targetConnections="conn-2">
+        <bounds x="946" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-S4" target="do-S5" archimateRelationship="dl3"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S5" archimateElement="S5" targetConnections="conn-3">
+        <bounds x="1255" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-S5" target="do-S6" archimateRelationship="dl4"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S6" archimateElement="S6" targetConnections="conn-4">
+        <bounds x="1564" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-S6" target="do-S7" archimateRelationship="dl5"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S7" archimateElement="S7" targetConnections="conn-5">
+        <bounds x="1873" y="20" width="230" height="54"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

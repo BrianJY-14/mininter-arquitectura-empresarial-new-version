@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="App and User Location - Fase C" id="id-appuserloc" version="4.9.0">
+  <folder name="Other" id="f-1" type="other">
+    <element xsi:type="archimate:Location" name="Sede Central MININTER (Lima)" id="L1" documentation="Ubicación"/>
+    <element xsi:type="archimate:Location" name="PCM / SEGDI (nacional)" id="L2" documentation="Ubicación"/>
+    <element xsi:type="archimate:Location" name="Entidades adscritas (PNP · Migraciones · SUCAMEC · INBP)" id="L3" documentation="Ubicación"/>
+    <element xsi:type="archimate:Location" name="Regiones / CORE-SEC" id="L4" documentation="Ubicación"/>
+    <element xsi:type="archimate:Location" name="Municipios / Gobiernos locales" id="L5" documentation="Ubicación"/>
+    <element xsi:type="archimate:Location" name="Ciudadanía (backlog v1)" id="L6" documentation="Ubicación"/>
+  </folder>
+  <folder name="Business" id="f-2" type="business">
+    <element xsi:type="archimate:BusinessRole" name="Alta Dirección · DGCS · OGTIC/DGIS · EA Function" id="u1" documentation="Usuario en Sede Central MININTER (Lima)"/>
+    <element xsi:type="archimate:BusinessRole" name="Enlaces / Liaisons" id="u3" documentation="Usuario en Entidades adscritas (PNP · Migraciones · SUCAMEC · INBP)"/>
+    <element xsi:type="archimate:BusinessRole" name="Coordinadores regionales" id="u4" documentation="Usuario en Regiones / CORE-SEC"/>
+    <element xsi:type="archimate:BusinessRole" name="Gerencias de Seg. Ciudadana" id="u5" documentation="Usuario en Municipios / Gobiernos locales"/>
+  </folder>
+  <folder name="Application" id="f-3" type="application">
+    <element xsi:type="archimate:ApplicationComponent" name="MAET (motor analítico)" id="a_maet" documentation="Aplicación en Sede Central MININTER (Lima)"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Data Lake federado" id="a_lake" documentation="Aplicación en Sede Central MININTER (Lima)"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Dashboards de rectoría" id="a_dash" documentation="Aplicación en Sede Central MININTER (Lima)"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Repository AE" id="a_repo" documentation="Aplicación en Sede Central MININTER (Lima)"/>
+    <element xsi:type="archimate:ApplicationComponent" name="PIDE — Interoperabilidad" id="a_pide" documentation="Aplicación en PCM / SEGDI (nacional)"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Sistemas fuente (SIDPOL, etc.)" id="a_src" documentation="Aplicación en Entidades adscritas (PNP · Migraciones · SUCAMEC · INBP)"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Dashboards (web)" id="a_dashr" documentation="Aplicación en Regiones / CORE-SEC"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Reportes SINASEC" id="a_repsi" documentation="Aplicación en Regiones / CORE-SEC"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Dashboards (web)" id="a_dashm" documentation="Aplicación en Municipios / Gobiernos locales"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Portal datos abiertos (backlog)" id="a_open" documentation="Aplicación en Ciudadanía (backlog v1)"/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:AggregationRelationship" id="aggL1u1" source="L1" target="u1"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL1a_maet" source="L1" target="a_maet"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL1a_lake" source="L1" target="a_lake"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL1a_dash" source="L1" target="a_dash"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL1a_repo" source="L1" target="a_repo"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu1a_maet" source="u1" target="a_maet"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu1a_lake" source="u1" target="a_lake"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu1a_dash" source="u1" target="a_dash"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu1a_repo" source="u1" target="a_repo"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL2a_pide" source="L2" target="a_pide"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL3u3" source="L3" target="u3"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL3a_src" source="L3" target="a_src"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu3a_src" source="u3" target="a_src"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL4u4" source="L4" target="u4"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL4a_dashr" source="L4" target="a_dashr"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL4a_repsi" source="L4" target="a_repsi"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu4a_dashr" source="u4" target="a_dashr"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu4a_repsi" source="u4" target="a_repsi"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL5u5" source="L5" target="u5"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL5a_dashm" source="L5" target="a_dashm"/>
+    <element xsi:type="archimate:AssociationRelationship" id="useu5a_dashm" source="u5" target="a_dashm"/>
+    <element xsi:type="archimate:AggregationRelationship" id="aggL6a_open" source="L6" target="a_open"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl0" source="a_src" target="a_pide" name="provee (vía PIDE)"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl1" source="a_pide" target="a_lake" name="ingesta"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl2" source="a_lake" target="a_maet" name="alimenta"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl3" source="a_maet" target="a_dash" name="genera"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl4" source="a_dash" target="a_dashr" name="publica"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl5" source="a_dash" target="a_dashm" name="publica"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl6" source="a_maet" target="a_repsi" name="genera"/>
+    <element xsi:type="archimate:FlowRelationship" id="fl7" source="a_dash" target="a_open" name="publica (backlog)"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Application and User Location" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-L1" archimateElement="L1">
+        <bounds x="607" y="376" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-L1" target="do-u1" archimateRelationship="aggL1u1"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-L1" target="do-a_maet" archimateRelationship="aggL1a_maet"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-L1" target="do-a_lake" archimateRelationship="aggL1a_lake"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-L1" target="do-a_dash" archimateRelationship="aggL1a_dash"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-L1" target="do-a_repo" archimateRelationship="aggL1a_repo"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-u1" archimateElement="u1" targetConnections="conn-0">
+        <bounds x="916" y="376" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-u1" target="do-a_maet" archimateRelationship="useu1a_maet"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-u1" target="do-a_lake" archimateRelationship="useu1a_lake"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-u1" target="do-a_dash" archimateRelationship="useu1a_dash"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-u1" target="do-a_repo" archimateRelationship="useu1a_repo"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_maet" archimateElement="a_maet" targetConnections="conn-1 conn-5 conn-24">
+        <bounds x="1504" y="338" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-25" source="do-a_maet" target="do-a_dash" archimateRelationship="fl3" name="genera"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-28" source="do-a_maet" target="do-a_repsi" archimateRelationship="fl6" name="genera"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_lake" archimateElement="a_lake" targetConnections="conn-2 conn-6 conn-23">
+        <bounds x="1225" y="251" width="200" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-24" source="do-a_lake" target="do-a_maet" archimateRelationship="fl2" name="alimenta"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_dash" archimateElement="a_dash" targetConnections="conn-3 conn-7 conn-25">
+        <bounds x="1813" y="430" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-26" source="do-a_dash" target="do-a_dashr" archimateRelationship="fl4" name="publica"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-27" source="do-a_dash" target="do-a_dashm" archimateRelationship="fl5" name="publica"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-29" source="do-a_dash" target="do-a_open" archimateRelationship="fl7" name="publica (backlog)"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_repo" archimateElement="a_repo" targetConnections="conn-4 conn-8">
+        <bounds x="1245" y="522" width="160" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-L2" archimateElement="L2">
+        <bounds x="607" y="116" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-L2" target="do-a_pide" archimateRelationship="aggL2a_pide"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_pide" archimateElement="a_pide" targetConnections="conn-9 conn-22">
+        <bounds x="916" y="68" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-23" source="do-a_pide" target="do-a_lake" archimateRelationship="fl1" name="ingesta"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-L3" archimateElement="L3">
+        <bounds x="20" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-L3" target="do-u3" archimateRelationship="aggL3u3"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-L3" target="do-a_src" archimateRelationship="aggL3a_src"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-u3" archimateElement="u3" targetConnections="conn-10">
+        <bounds x="328" y="66" width="200" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-u3" target="do-a_src" archimateRelationship="useu3a_src"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_src" archimateElement="a_src" targetConnections="conn-11 conn-12">
+        <bounds x="607" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-22" source="do-a_src" target="do-a_pide" archimateRelationship="fl0" name="provee (vía PIDE)"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-L4" archimateElement="L4">
+        <bounds x="1515" y="159" width="208" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-L4" target="do-u4" archimateRelationship="aggL4u4"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-14" source="do-L4" target="do-a_dashr" archimateRelationship="aggL4a_dashr"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-15" source="do-L4" target="do-a_repsi" archimateRelationship="aggL4a_repsi"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-u4" archimateElement="u4" targetConnections="conn-13">
+        <bounds x="1813" y="159" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-16" source="do-u4" target="do-a_dashr" archimateRelationship="useu4a_dashr"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-17" source="do-u4" target="do-a_repsi" archimateRelationship="useu4a_repsi"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_dashr" archimateElement="a_dashr" targetConnections="conn-14 conn-16 conn-26">
+        <bounds x="2145" y="255" width="184" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_repsi" archimateElement="a_repsi" targetConnections="conn-15 conn-17 conn-28">
+        <bounds x="2145" y="158" width="184" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-L5" archimateElement="L5">
+        <bounds x="1504" y="709" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-18" source="do-L5" target="do-u5" archimateRelationship="aggL5u5"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-19" source="do-L5" target="do-a_dashm" archimateRelationship="aggL5a_dashm"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-u5" archimateElement="u5" targetConnections="conn-18">
+        <bounds x="1813" y="711" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-20" source="do-u5" target="do-a_dashm" archimateRelationship="useu5a_dashm"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_dashm" archimateElement="a_dashm" targetConnections="conn-19 conn-20 conn-27">
+        <bounds x="2145" y="619" width="184" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-L6" archimateElement="L6">
+        <bounds x="1813" y="527" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-21" source="do-L6" target="do-a_open" archimateRelationship="aggL6a_open"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-a_open" archimateElement="a_open" targetConnections="conn-21 conn-29">
+        <bounds x="2122" y="476" width="230" height="54"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

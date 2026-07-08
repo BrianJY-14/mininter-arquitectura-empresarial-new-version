@@ -1,0 +1,89 @@
+@startuml Product_Lifecycle_Diagram_MININTER
+' Product Lifecycle Diagram - AE Federada MININTER (Fase B / TOGAF 9.2)
+' Producto modelado: Servicio de Inteligencia Estrategica Territorial
+'                    (producto de informacion insignia: ZonaRiesgoTerritorial)
+' Nota: PlantUML no traza curvas; la evolucion se aproxima con bandas por fase.
+title Product Lifecycle Diagram — Servicio de Inteligencia Estratégica Territorial\nProducto de información: ZonaRiesgoTerritorial · AE Federada MININTER — Fase B (TOGAF 9.2)
+
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultTextAlignment center
+skinparam packageStyle rectangle
+skinparam node { BackgroundColor #FFFFFF BorderColor #9AA6B2 FontColor #2B3742 }
+skinparam rectangle { BorderColor #7A8896 FontColor #2B3742 }
+skinparam package { BorderColor #6B7A88 FontColor #16324B }
+
+' ================= Curva 1: ADOPCION (aprox. por bandas) =================
+rectangle "Curva 1 — ADOPCIÓN por usuarios de negocio (uso / demanda institucional)" as ADOPT #EAF1FB {
+  node "muy baja"      as a1
+  node "baja → media"  as a2
+  node "media → alta"  as a3
+  node "alta (pico)"   as a4
+  node "declive"       as a5
+}
+a1 -[hidden]right- a2
+a2 -[hidden]right- a3
+a3 -[hidden]right- a4
+a4 -[hidden]right- a5
+
+' ================= Curva 2: VALOR PUBLICO (aprox. por bandas) =================
+rectangle "Curva 2 — VALOR PÚBLICO / retorno para la misión (beneficio institucional acumulado)" as VALUE #FDF3E7 {
+  node "inversión (–)"    as v1
+  node "≈ 0 (piloto)"     as v2
+  node "creciente (+)"    as v3
+  node "máximo (+)"       as v4
+  node "decreciente"      as v5
+}
+v1 -[hidden]right- v2
+v2 -[hidden]right- v3
+v3 -[hidden]right- v4
+v4 -[hidden]right- v5
+
+' ================= Fases del ciclo de vida =================
+package "1. Concepción / Diseño\n(Preliminar – B)" as P1 {
+  rectangle "• Necesidad y alcance (Árbol de objetivos)\n• Reglas: «zonas, no personas»; requisitos B2\n• Responsable: DGIS (accountable)\n• Gobierno: Principios AP; Architecture Board" as C1 #EEF3FB
+}
+package "2. Introducción / Piloto\n(T1–T2 · 2026)" as P2 {
+  rectangle "• Prototipo en INNOVA; data lake federado\n• Validación controlada; supervisión humana\n• EIPD (DS 016-2024); IA responsable (DS 115-2025)\n• Primeros ZonaRiesgo y dashboards" as C2 #FDF6EC
+}
+package "3. Crecimiento / Despliegue\n(T2–T3 · 2026-27)" as P3 {
+  rectangle "• Ampliación a usuarios del SINASEC\n• Integración vía PIDE; acuerdos de datos\n• Publicación interna; ReporteSINASEC\n• Estandarización de M01.03.01" as C3 #EAF3EA
+}
+package "4. Madurez / Operación institucional\n(T3+ · 2027-28)" as P4 {
+  rectangle "• Uso para formular y evaluar políticas\n• Mejora continua; datos abiertos agregados\n• Compliance Assessment y auditoría\n• KPIs: completitud ≥95%; PIDE ≥15" as C4 #F3EEF8
+}
+package "5. Declive / Retiro o Reemplazo\n(Fase H · futuro)" as P5 {
+  rectangle "• Retención y anonimización (Ley 29733)\n• Reemplazo del modelo (nueva versión)\n• Desactivación de indicadores obsoletos\n• Decisión: Architecture Change Request" as C5 #F7ECEC
+}
+P1 -[hidden]right- P2
+P2 -[hidden]right- P3
+P3 -[hidden]right- P4
+P4 -[hidden]right- P5
+
+' ================= Alineacion de columnas (fase ↔ bandas de curva) =================
+a1 -[hidden]down- v1
+a2 -[hidden]down- v2
+a3 -[hidden]down- v3
+a4 -[hidden]down- v4
+a5 -[hidden]down- v5
+v1 -[hidden]down- P1
+v2 -[hidden]down- P2
+v3 -[hidden]down- P3
+v4 -[hidden]down- P4
+v5 -[hidden]down- P5
+
+' ================= Decisiones de negocio (hitos) =================
+note as HITOS
+  Decisiones de negocio (hitos): Aprobación Visión/RfAW (fin de fase 1) ·
+  Go-live / fin de piloto (fin de fase 2) · Publicación SINASEC (fase 3) ·
+  Revisión de continuidad (fase 4) · Retiro o reemplazo vía ACR (fase 5)
+end note
+P3 .. HITOS
+
+legend bottom
+  Curva 1 (adopción): crece en piloto y despliegue, satura en madurez y declina hacia el retiro.
+  Curva 2 (valor público): negativa en diseño/piloto (inversión), crece en despliegue, pico en madurez, decrece en retiro.
+  Eje vertical = valor institucional / adopción (escala conceptual). Eje horizontal = fases del ciclo de vida.
+endlegend
+
+@enduml

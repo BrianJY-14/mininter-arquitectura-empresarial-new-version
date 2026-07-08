@@ -1,0 +1,50 @@
+@startuml Application_Communication_Diagram_MININTER
+' Application Communication Diagram — AE Federada MININTER · Fase C (TOGAF)
+' Componentes de aplicación físicos y su comunicación (mecanismo de integración por flecha).
+title Application Communication Diagram — AE Federada MININTER · Fase C (TOGAF)
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultTextAlignment center
+skinparam rectangle{ roundCorner 8 }
+
+rectangle "**Bus PIDE / API Gateway**\n//integración e interoperabilidad//" as PIDE #FAD9A6
+database "BD Operacional (BDOI)" as BDOI #EAF1FB
+database "BD Normativa (BDGN)" as BDGN #EAF1FB
+database "Data Lake Centralizado" as LAKE #EAF1FB
+database "Data Warehouse (DWAS)" as DWAS #EAF1FB
+rectangle "**Motor Analítico (MAET)**\n//zonas, no personas//" as MAET #FDF3E7
+rectangle "Dashboard Estratégico" as DASH #E3EFE3
+rectangle "Sistema de Alertas (SAC)\n<<backlog v1>>" as SAC #FBF3E2
+rectangle "Plataforma GIS / Geoespacial" as GIS #ECECEC
+rectangle "Plataforma Videovigilancia" as VID #ECECEC
+rectangle "IAM (SIAM)" as SIAM #EAF3EA
+rectangle "SGSI / CSIRT" as SGSI #EAF3EA
+database "Repositorio Sectorial (RDSA)" as RDSA #EAF1FB
+rectangle "Gobierno de Datos Personales" as GDP #EAF3EA
+
+PIDE --> BDOI : ingesta (PIDE / REST)
+PIDE --> LAKE : streaming / ETL
+PIDE --> RDSA : agregados sectoriales (PIDE)
+BDOI --> LAKE : ETL
+BDGN --> LAKE : ETL
+VID  --> LAKE : metadatos de eventos
+GIS  --> MAET : capas geo (WFS/WMS)
+LAKE --> MAET : datos refinados
+MAET --> DWAS : carga analítica (batch)
+DWAS --> DASH : API REST / BI
+DWAS --> PIDE : expone indicadores agregados
+DWAS ..> SAC  : zonas de riesgo (backlog v1)
+GDP  --> LAKE : gobierno de datos (protección, EIPD)
+SIAM --> PIDE : IAM (OAuth2)
+LAKE --> SGSI : auditoría / eventos
+
+note bottom
+  Transversales: IAM (SIAM) autentica y autoriza a TODOS los componentes (OAuth2);
+  SGSI / CSIRT audita y registra eventos de TODOS (ISO 27001). Se grafican una sola vez para no saturar.
+  Flujo punteado = backlog v1 (canal ciudadano). Interoperabilidad solo por PIDE; datos personales minimizados.
+end note
+legend bottom
+  Integración (PIDE) · Bases / Repositorios · Analítico (MAET) · Consumidor (Dashboard) · Seguridad / Gobierno
+endlegend
+@enduml

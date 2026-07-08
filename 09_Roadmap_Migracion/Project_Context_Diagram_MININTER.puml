@@ -1,0 +1,42 @@
+@startuml Project_Context_Diagram_MININTER
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+title Project Context Diagram — AE Federada MININTER (Fase E)
+
+rectangle "Principios y requisitos (insumos)" {
+  card "Principios de Arquitectura (PP-2)" as p1
+  card "Requisitos B2 (RF/RNF/RL)" as p2
+  card "Restricciones legales (DS 115 · Ley 29733)" as p3
+  card "Drivers PP-1 / PGD 2025-2028" as p4
+}
+rectangle "Programa: Plataforma de Inteligencia Estratégica Territorial (AE Federada)" as PRJ #FAD9A6
+rectangle "Resultados esperados" {
+  card "Diagnósticos territoriales" as o1
+  card "Zonas de riesgo priorizadas" as o2
+  card "Reportes de seguimiento SINASEC" as o3
+  card "Dashboards de rectoría" as o4
+  card "KPIs de seguridad 2028" as o5
+}
+rectangle "Stakeholders / dependencias" {
+  actor "Alta Dirección / Comité" as k1
+  actor "DGCS / ONASC" as k2
+  actor "Entidades adscritas / PIDE" as k3
+  actor "PCM / SEGDI" as k4
+  actor "MEF / DGPP" as k5
+}
+p1 --> PRJ
+p2 --> PRJ
+p3 --> PRJ
+p4 --> PRJ
+PRJ --> o1
+PRJ --> o2
+PRJ --> o3
+PRJ --> o4
+PRJ --> o5
+k1 .. PRJ
+k2 .. PRJ
+k3 .. PRJ
+k4 .. PRJ
+k5 .. PRJ
+@enduml

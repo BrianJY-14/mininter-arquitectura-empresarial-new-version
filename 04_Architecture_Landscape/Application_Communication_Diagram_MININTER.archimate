@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Application Communication MININTER - Fase C" id="id-acd-model" version="4.9.0">
+  <folder name="Application" id="f-1" type="application">
+    <element xsi:type="archimate:ApplicationComponent" name="Bus PIDE / API Gateway" id="ac-pide" documentation="Integracion e interoperabilidad gobernada. Central."/>
+    <element xsi:type="archimate:ApplicationComponent" name="BD Operacional (BDOI)" id="ac-bdoi" documentation="OLTP operativo: incidentes, denuncias, eventos."/>
+    <element xsi:type="archimate:ApplicationComponent" name="BD Normativa (BDGN)" id="ac-bdgn" documentation="OLTP normativo: politicas, programas, indicadores."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Data Lake Centralizado" id="ac-lake" documentation="Repositorio gobernado (Raw/Trusted/Refined)."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Data Warehouse (DWAS)" id="ac-dwas" documentation="OLAP: salidas analiticas agregadas."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Motor Analitico (MAET)" id="ac-maet" documentation="Analitica territorial (zonas, no personas)."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Dashboard Estrategico" id="ac-dash" documentation="Visualizacion / BI para rectoria."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Sistema de Alertas (SAC) [backlog v1]" id="ac-sac" documentation="Canal ciudadano de alertas. Backlog v1."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Plataforma GIS / Geoespacial" id="ac-gis" documentation="Capas territoriales y analisis espacial."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Plataforma Videovigilancia" id="ac-vid" documentation="Metadatos de eventos (agregado)."/>
+    <element xsi:type="archimate:ApplicationComponent" name="IAM (SIAM)" id="ac-siam" documentation="Identidad y acceso (OAuth2). Transversal."/>
+    <element xsi:type="archimate:ApplicationComponent" name="SGSI / CSIRT" id="ac-sgsi" documentation="Auditoria, trazabilidad e incidentes de seguridad. Transversal."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Repositorio Sectorial (RDSA)" id="ac-rdsa" documentation="Agregados sectoriales (INBP, Migraciones, SUCAMEC)."/>
+    <element xsi:type="archimate:ApplicationComponent" name="Gobierno de Datos Personales" id="ac-gdp" documentation="Oficial de Datos, bancos de datos, EIPD."/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:FlowRelationship" id="acf1" source="ac-pide" target="ac-bdoi" name="ingesta (PIDE / REST)"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf2" source="ac-pide" target="ac-lake" name="streaming / ETL"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf3" source="ac-pide" target="ac-rdsa" name="agregados sectoriales (PIDE)"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf4" source="ac-bdoi" target="ac-lake" name="ETL"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf5" source="ac-bdgn" target="ac-lake" name="ETL"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf6" source="ac-vid" target="ac-lake" name="metadatos de eventos"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf7" source="ac-gis" target="ac-maet" name="capas geo (WFS/WMS)"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf8" source="ac-lake" target="ac-maet" name="datos refinados"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf9" source="ac-maet" target="ac-dwas" name="carga analitica (batch)"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf10" source="ac-dwas" target="ac-dash" name="API REST / BI"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf11" source="ac-dwas" target="ac-pide" name="expone indicadores agregados"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf12" source="ac-dwas" target="ac-sac" name="zonas de riesgo (backlog v1)"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf13" source="ac-gdp" target="ac-lake" name="gobierno de datos (proteccion, EIPD)"/>
+    <element xsi:type="archimate:ServingRelationship" id="acf14" source="ac-siam" target="ac-pide" name="IAM (OAuth2) - transversal"/>
+    <element xsi:type="archimate:FlowRelationship" id="acf15" source="ac-lake" target="ac-sgsi" name="auditoria / eventos - transversal"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Comunicación de Aplicaciones - Fase C" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-ac-pide" archimateElement="ac-pide" targetConnections="conn-10 conn-13">
+        <bounds x="235" y="448" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-ac-pide" target="do-ac-bdoi" archimateRelationship="acf1" name="ingesta (PIDE / REST)"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-ac-pide" target="do-ac-lake" archimateRelationship="acf2" name="streaming / ETL"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-ac-pide" target="do-ac-rdsa" archimateRelationship="acf3" name="agregados sectoriales (PIDE)"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-bdoi" archimateElement="ac-bdoi" targetConnections="conn-0">
+        <bounds x="548" y="311" width="223" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-ac-bdoi" target="do-ac-lake" archimateRelationship="acf4" name="ETL"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-bdgn" archimateElement="ac-bdgn">
+        <bounds x="555" y="20" width="208" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-ac-bdgn" target="do-ac-lake" archimateRelationship="acf5" name="ETL"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-lake" archimateElement="ac-lake" targetConnections="conn-1 conn-3 conn-4 conn-5 conn-12">
+        <bounds x="853" y="263" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-ac-lake" target="do-ac-maet" archimateRelationship="acf8" name="datos refinados"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-14" source="do-ac-lake" target="do-ac-sgsi" archimateRelationship="acf15" name="auditoria / eventos - transversal"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-dwas" archimateElement="ac-dwas" targetConnections="conn-8">
+        <bounds x="1472" y="401" width="223" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-ac-dwas" target="do-ac-dash" archimateRelationship="acf10" name="API REST / BI"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-ac-dwas" target="do-ac-pide" archimateRelationship="acf11" name="expone indicadores agregados"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-ac-dwas" target="do-ac-sac" archimateRelationship="acf12" name="zonas de riesgo (backlog v1)"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-maet" archimateElement="ac-maet" targetConnections="conn-6 conn-7">
+        <bounds x="1162" y="214" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-ac-maet" target="do-ac-dwas" archimateRelationship="acf9" name="carga analitica (batch)"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-dash" archimateElement="ac-dash" targetConnections="conn-9">
+        <bounds x="1778" y="351" width="223" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-sac" archimateElement="ac-sac" targetConnections="conn-11">
+        <bounds x="1774" y="448" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-gis" archimateElement="ac-gis">
+        <bounds x="853" y="166" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-ac-gis" target="do-ac-maet" archimateRelationship="acf7" name="capas geo (WFS/WMS)"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-vid" archimateElement="ac-vid">
+        <bounds x="544" y="116" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-ac-vid" target="do-ac-lake" archimateRelationship="acf6" name="metadatos de eventos"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-siam" archimateElement="ac-siam">
+        <bounds x="20" y="448" width="136" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-ac-siam" target="do-ac-pide" archimateRelationship="acf14" name="IAM (OAuth2) - transversal"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-sgsi" archimateElement="ac-sgsi" targetConnections="conn-14">
+        <bounds x="1201" y="311" width="152" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-rdsa" archimateElement="ac-rdsa" targetConnections="conn-2">
+        <bounds x="544" y="494" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ac-gdp" archimateElement="ac-gdp">
+        <bounds x="544" y="214" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-ac-gdp" target="do-ac-lake" archimateRelationship="acf13" name="gobierno de datos (proteccion, EIPD)"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

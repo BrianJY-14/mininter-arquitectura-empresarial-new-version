@@ -1,0 +1,48 @@
+@startuml System_Use_Case_Diagram_MININTER
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam usecase{BackgroundColor #FDF3E7 BorderColor #C77F0A}
+title System Use Case Diagram — AE Federada MININTER (Fase C)
+
+actor "Analista territorial (DGCS)" as AN
+actor "DGCS / ONASC (operador)" as ON
+actor "EA Function (motor MAET)" as EA
+actor "Alta Dirección / Comité Gob. AE" as AD
+actor "DGSC / SINASEC" as SI
+actor "Municipios y regiones" as MU
+actor "Entidades adscritas / PIDE" as PI
+actor "Ciudadanía (backlog v1)" as CI
+rectangle "Plataforma de Inteligencia Estratégica Territorial (MAET)" {
+  usecase "Consultar diagnóstico territorial de seguridad" as UC1
+  usecase "Generar zona de riesgo territorial" as UC2
+  usecase "Construir escenario de priorización" as UC3
+  usecase "Publicar reporte de seguimiento SINASEC" as UC4
+  usecase "Visualizar dashboard / mapa de calor" as UC5
+  usecase "Ingestar datos vía PIDE" as UC6
+  usecase "Gestionar gobierno de datos (calidad, linaje)" as UC7
+  usecase "Publicar datos abiertos / alerta ciudadana (backlog)" as UC8
+}
+AN --> UC1
+AN --> UC2
+AN --> UC3
+AN --> UC5
+ON --> UC1
+ON --> UC3
+ON --> UC4
+EA --> UC2
+EA --> UC7
+AD --> UC1
+AD --> UC3
+AD --> UC5
+SI --> UC4
+SI --> UC2
+MU --> UC4
+MU --> UC5
+PI --> UC6
+CI --> UC8
+UC1 ..> UC6 : «include»
+UC2 ..> UC6 : «include»
+UC3 ..> UC2 : «include»
+UC4 ..> UC5 : «extend»
+@enduml

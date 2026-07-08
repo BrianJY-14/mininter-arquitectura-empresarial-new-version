@@ -1,10 +1,935 @@
 {
-  "generatedAt": "2026-07-03T22:48:15.801710+00:00",
+  "generatedAt": "2026-07-08T03:11:40.588505+00:00",
   "links": [
     {
-      "reportSection": "Arquitectura objetivo",
+      "reportSection": "Gestion",
+      "artifactId": "GT-BIT-001",
+      "path": "00_Gestion_Trabajo/Bitacora_Reuniones.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "GEST-GLO-001-GLOSARIO-MININTER",
+      "path": "00_Gestion_Trabajo/GEST-GLO-001_Glosario_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "GEST-IDX-001-INDICE-MAESTRO-REPOSITORIO",
+      "path": "00_Gestion_Trabajo/GEST-IDX-001_Indice_Maestro_Repositorio_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Gestion",
+      "artifactId": "GT-GLO-001",
+      "path": "00_Gestion_Trabajo/Glosario_Arquitectura.md"
+    },
+    {
+      "reportSection": "Gestion",
+      "artifactId": "GT-IND-001",
+      "path": "00_Gestion_Trabajo/Indice_Maestro_Repositorio.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MIGRACION-ARTEFACTOS-REPOSITORIO",
+      "path": "00_Gestion_Trabajo/Migracion_Artefactos_Repositorio.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "00-README",
+      "path": "00_Gestion_Trabajo/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A1-ARCHITECTURE-VISION-MININTER",
+      "path": "01_BMM_Motivacion/A1_Architecture_Vision_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "ARBOL-PROBLEMAS-OBJETIVOS-AE-MININTER",
+      "path": "01_BMM_Motivacion/Arbol_Problemas_Objetivos_AE_MININTER.docx"
+    },
+    {
+      "reportSection": "BMM",
+      "artifactId": "BMM-PRO-001",
+      "path": "01_BMM_Motivacion/Mapa_Problema_Publico.md"
+    },
+    {
+      "reportSection": "BMM",
+      "artifactId": "BMM-TRA-001",
+      "path": "01_BMM_Motivacion/Matriz_Trazabilidad_BMM.csv"
+    },
+    {
+      "reportSection": "BMM",
+      "artifactId": "BMM-MOD-001",
+      "path": "01_BMM_Motivacion/Modelo_BMM_MININTER.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MODELO-DE-MOTIVACION-AE-MININTER",
+      "path": "01_BMM_Motivacion/Modelo_de_Motivacion_AE_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MOT-MAT-001-MATRIZ-TRAZABILIDAD-BMM",
+      "path": "01_BMM_Motivacion/MOT-MAT-001_Matriz_Trazabilidad_BMM_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PP1-BUSINESS-PRINCIPLES-GOALS-DRIVERS-MININTER",
+      "path": "01_BMM_Motivacion/PP1_Business_Principles_Goals_Drivers_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "01-README",
+      "path": "01_BMM_Motivacion/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SOLUTION-CONCEPT-DIAGRAM-MININTER",
+      "path": "01_BMM_Motivacion/Solution_Concept_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SOLUTION-CONCEPT-DIAGRAM-MININTER-2",
+      "path": "01_BMM_Motivacion/Solution_Concept_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SOLUTION-CONCEPT-DIAGRAM-MININTER-3",
+      "path": "01_BMM_Motivacion/Solution_Concept_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SOLUTION-CONCEPT-DIAGRAM-MININTER-4",
+      "path": "01_BMM_Motivacion/Solution_Concept_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "VALUE-CHAIN-DIAGRAM-MININTER",
+      "path": "01_BMM_Motivacion/Value_Chain_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "VALUE-CHAIN-DIAGRAM-MININTER-2",
+      "path": "01_BMM_Motivacion/Value_Chain_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Preliminar",
+      "artifactId": "META-MET-001",
+      "path": "02_Architecture_Metamodel/Metodo_ADM_Adaptado.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "P-REP-DOC-001-INITIAL-ARCHITECTURE",
+      "path": "02_Architecture_Metamodel/P-REP-DOC-001_Initial_Architecture_Repository_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PP4-TAILORED-ARCHITECTURE-FRAMEWORK-MININTER",
+      "path": "02_Architecture_Metamodel/PP4_Tailored_Architecture_Framework_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PP5-ARCHITECTURE-REPOSITORY-MININTER",
+      "path": "02_Architecture_Metamodel/PP5_Architecture_Repository_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "02-README",
+      "path": "02_Architecture_Metamodel/README.md"
+    },
+    {
+      "reportSection": "Preliminar",
+      "artifactId": "META-TAX-001",
+      "path": "02_Architecture_Metamodel/Taxonomia_Entregables.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A2-STATEMENT-OF-ARCHITECTURE-WORK-MININTER",
+      "path": "03_Architecture_Capability/A2_Statement_of_Architecture_Work_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A3-CAPABILITY-ASSESSMENT-MININTER",
+      "path": "03_Architecture_Capability/A3_Capability_Assessment_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A3-CAPABILITY-ASSESSMENT-MININTER-V1",
+      "path": "03_Architecture_Capability/A3_Capability_Assessment_MININTER_v1.1.docx"
+    },
+    {
+      "reportSection": "Preliminar",
+      "artifactId": "CAP-GOB-001",
+      "path": "03_Architecture_Capability/Gobierno_AE.md"
+    },
+    {
+      "reportSection": "Preliminar",
+      "artifactId": "CAP-RACI-001",
+      "path": "03_Architecture_Capability/Matriz_RACI_AE.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "P-GOV-DOC-001-ARCHITECTURE-GOVERNANCE",
+      "path": "03_Architecture_Capability/P-GOV-DOC-001_Architecture_Governance_Framework_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PP2-ARCHITECTURE-PRINCIPLES-MININTER",
+      "path": "03_Architecture_Capability/PP2_Architecture_Principles_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PP3-ORGANIZATIONAL-MODEL-EA-MININTER",
+      "path": "03_Architecture_Capability/PP3_Organizational_Model_EA_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PP6-REQUEST-FOR-ARCHITECTURE-WORK-MININTER",
+      "path": "03_Architecture_Capability/PP6_Request_for_Architecture_Work_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PRINCIPLES-CATALOG-AE-MININTER",
+      "path": "03_Architecture_Capability/Principles_Catalog_AE_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "03-README",
+      "path": "03_Architecture_Capability/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-AND-USER-LOCATION-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Application_and_User_Location_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-AND-USER-LOCATION-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/Application_and_User_Location_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-AND-USER-LOCATION-DIAGRAM-MININTER-3",
+      "path": "04_Architecture_Landscape/Application_and_User_Location_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-AND-USER-LOCATION-DIAGRAM-MININTER-4",
+      "path": "04_Architecture_Landscape/Application_and_User_Location_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-COMMUNICATION-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Application_Communication_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-COMMUNICATION-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/Application_Communication_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-COMMUNICATION-DIAGRAM-MININTER-3",
+      "path": "04_Architecture_Landscape/Application_Communication_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "APPLICATION-COMMUNICATION-DIAGRAM-MININTER-4",
+      "path": "04_Architecture_Landscape/Application_Communication_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "B/C/D",
       "artifactId": "LAND-ADD-001",
       "path": "04_Architecture_Landscape/Architecture_Definition_Document_v0.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-NEG-CAT-001-CATALOGO-CAPACIDADES",
+      "path": "04_Architecture_Landscape/B-NEG-CAT-001_Catalogo_Capacidades_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-NEG-DIA-001-BUSINESS-PROCESS",
+      "path": "04_Architecture_Landscape/B-NEG-DIA-001_Business_Process_Rectoria_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-NEG-DIA-001-BUSINESS-PROCESS-2",
+      "path": "04_Architecture_Landscape/B-NEG-DIA-001_Business_Process_Rectoria_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-NEG-DIA-001-BUSINESS-PROCESS-3",
+      "path": "04_Architecture_Landscape/B-NEG-DIA-001_Business_Process_Rectoria_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-NEG-DIA-001-BUSINESS-PROCESS-4",
+      "path": "04_Architecture_Landscape/B-NEG-DIA-001_Business_Process_Rectoria_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-NEG-DOC-001-BUSINESS-ARCHITECTURE",
+      "path": "04_Architecture_Landscape/B-NEG-DOC-001_Business_Architecture_Baseline_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-NEG-MAT-001-BUSINESS-ARCHITECTURE",
+      "path": "04_Architecture_Landscape/B-NEG-MAT-001_Business_Architecture_Gap_Analysis_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B1-ARCHITECTURE-DEFINITION-BUSINESS-MININTER",
+      "path": "04_Architecture_Landscape/B1_Architecture_Definition_Business_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B3-ARCHITECTURE-ROADMAP-V0-MININTER",
+      "path": "04_Architecture_Landscape/B3_Architecture_Roadmap_v0_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B-ARTEFACTOS-NEGOCIO-CATALOGOS-MATRICES-MININTER",
+      "path": "04_Architecture_Landscape/B_Artefactos_Negocio_Catalogos_Matrices_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "BUSINESS-FOOTPRINT-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Business_Footprint_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "BUSINESS-FOOTPRINT-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/Business_Footprint_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "BUSINESS-SERVICES-INFORMATION-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Business_Services_Information_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "BUSINESS-SERVICES-INFORMATION-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/Business_Services_Information_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "BUSINESS-SERVICES-INFORMATION-DIAGRAM-MININTER-3",
+      "path": "04_Architecture_Landscape/Business_Services_Information_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-APP-DOC-001-APPLICATION-ARCHITECTURE",
+      "path": "04_Architecture_Landscape/C-APP-DOC-001_Application_Architecture_Baseline_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-APP-MAT-001-APPLICATION-GAP",
+      "path": "04_Architecture_Landscape/C-APP-MAT-001_Application_Gap_Analysis_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-APP-MAT-002-ROLE-SYSTEM",
+      "path": "04_Architecture_Landscape/C-APP-MAT-002_Role_System_Matrix_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-APP-MAT-003-SYSTEM-ORGANISATION",
+      "path": "04_Architecture_Landscape/C-APP-MAT-003_System_Organisation_Matrix_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-DAT-DIA-001-DATA-LIFECYCLE",
+      "path": "04_Architecture_Landscape/C-DAT-DIA-001_Data_Lifecycle_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-DAT-DIA-001-DATA-LIFECYCLE-2",
+      "path": "04_Architecture_Landscape/C-DAT-DIA-001_Data_Lifecycle_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-DAT-DIA-001-DATA-LIFECYCLE-3",
+      "path": "04_Architecture_Landscape/C-DAT-DIA-001_Data_Lifecycle_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-DAT-DIA-001-DATA-LIFECYCLE-4",
+      "path": "04_Architecture_Landscape/C-DAT-DIA-001_Data_Lifecycle_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-DAT-DOC-001-DATA-ARCHITECTURE",
+      "path": "04_Architecture_Landscape/C-DAT-DOC-001_Data_Architecture_Baseline_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-DAT-MAT-001-DATA-SECURITY",
+      "path": "04_Architecture_Landscape/C-DAT-MAT-001_Data_Security_Classification_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "C-DAT-MAT-002-DATA-GAP",
+      "path": "04_Architecture_Landscape/C-DAT-MAT-002_Data_Gap_Analysis_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-APPLICATIONS-PORTFOLIO-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Applications_Portfolio_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Fase B",
+      "artifactId": "B-CAP-001",
+      "path": "04_Architecture_Landscape/Catalogo_Capacidades_Negocio.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-CONTRACT-MEASURE-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Contract_Measure_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-DRIVER-GOAL-OBJECTIVE-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Driver_Goal_Objective_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Fase C",
+      "artifactId": "C-DATA-001",
+      "path": "04_Architecture_Landscape/Catalogo_Entidades_Datos.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-INTERFACE-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Interface_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-LOCATION-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Location_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-ORGANISATION-ACTOR-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Organisation_Actor_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Fase C",
+      "artifactId": "C-APP-001",
+      "path": "04_Architecture_Landscape/Catalogo_Portafolio_Aplicaciones.csv"
+    },
+    {
+      "reportSection": "Fase D",
+      "artifactId": "D-TECH-001",
+      "path": "04_Architecture_Landscape/Catalogo_Portafolio_Tecnologia.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-PROCESS-EVENT-CONTROL-PRODUCT-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Process_Event_Control_Product_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-ROLE-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Role_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CATALOGO-SERVICE-FUNCTION-MININTER",
+      "path": "04_Architecture_Landscape/Catalogo_Service_Function_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CLASS-DIAGRAM-DATAMODEL-MININTER",
+      "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CLASS-DIAGRAM-DATAMODEL-MININTER-2",
+      "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CLASS-DIAGRAM-DATAMODEL-MININTER-3",
+      "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CLASS-DIAGRAM-DATAMODEL-MININTER-4",
+      "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "D-TEC-DOC-001-TECHNOLOGY-ARCHITECTURE",
+      "path": "04_Architecture_Landscape/D-TEC-DOC-001_Technology_Architecture_Baseline_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "D-TEC-MAT-001-TECHNOLOGY-GAP",
+      "path": "04_Architecture_Landscape/D-TEC-MAT-001_Technology_Gap_Analysis_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "D-TEC-MAT-002-SYSTEM-TECHNOLOGY",
+      "path": "04_Architecture_Landscape/D-TEC-MAT-002_System_Technology_Matrix_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "DATA-DISSEMINATION-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Data_Dissemination_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "DATA-DISSEMINATION-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/Data_Dissemination_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "DATA-DISSEMINATION-DIAGRAM-MININTER-3",
+      "path": "04_Architecture_Landscape/Data_Dissemination_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "DATA-DISSEMINATION-DIAGRAM-MININTER-4",
+      "path": "04_Architecture_Landscape/Data_Dissemination_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "04-ENTIDAD-DE-DATOS-MATRIZ-DE-FUNCIONES",
+      "path": "04_Architecture_Landscape/Entidad de Datos - Matriz de Funciones Empresariales_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "F-MIG-DOC-001-UPDATED-ARCHITECTURE",
+      "path": "04_Architecture_Landscape/F-MIG-DOC-001_Updated_Architecture_Definition_Document_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "F1-ARCHITECTURE-BUILDING-BLOCKS-MININTER",
+      "path": "04_Architecture_Landscape/F1_Architecture_Building_Blocks_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-AMPUERO-APLICACION-TECNOLOGIA-Y",
+      "path": "04_Architecture_Landscape/FASE_D_AMPUERO_Aplicacion_Tecnologia_y_Ambiente.xls"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-AMPUERO-APLICACION-TECNOLOGIA-Y-2",
+      "path": "04_Architecture_Landscape/FASE_D_AMPUERO_Aplicacion_Tecnologia_y_Ambiente_V.2.xls"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-AMPUERO-DIAGRAMA-DE-ENTORNOS",
+      "path": "04_Architecture_Landscape/FASE_D_AMPUERO_Diagrama_de_entornos_y_ubicacion.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-AMPUERO-DIAGRAMA-DE-ENTORNOS-2",
+      "path": "04_Architecture_Landscape/FASE_D_AMPUERO_Diagrama_de_Entornos_y_Ubicaciones.xls"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-AMPUERO-DIAGRAMA-DE-ENTORNOS-3",
+      "path": "04_Architecture_Landscape/FASE_D_AMPUERO_Diagrama_de_Entornos_y_Ubicaciones_V.2.pptx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-AMPUERO-DIAGRAMA-DE-ENTORNOS-4",
+      "path": "04_Architecture_Landscape/FASE_D_AMPUERO_Diagrama_de_Entornos_y_Ubicaciones_V.2.xls"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-CAMA-NETWORK-HARDWARE-DIAGRAM",
+      "path": "04_Architecture_Landscape/FASE_D_CAMA_Network_Hardware_Diagram_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-CAMA-PROCESSING-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/FASE_D_CAMA_Processing_Diagram_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-URBANO-PLATFORM-DECOMPOSITION-MININTER",
+      "path": "04_Architecture_Landscape/Fase_D_Urbano_Platform_Decomposition_MININTER_v2.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FASE-D-URBANO-TECHNOLOGY-PORTFOLIO-CATALOG",
+      "path": "04_Architecture_Landscape/Fase_D_Urbano_Technology_Portfolio_Catalog_MININTER_v2.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FUNCTIONAL-DECOMPOSITION-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Functional_Decomposition_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FUNCTIONAL-DECOMPOSITION-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/Functional_Decomposition_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FUNCTIONAL-DECOMPOSITION-DIAGRAM-MININTER-3",
+      "path": "04_Architecture_Landscape/Functional_Decomposition_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MATRIZ-ACTOR-ROLE-MININTER",
+      "path": "04_Architecture_Landscape/Matriz_Actor_Role_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MATRIZ-APPLICATION-INTERACTION-MININTER",
+      "path": "04_Architecture_Landscape/Matriz_Application_Interaction_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MATRIZ-BUSINESS-INTERACTION-MININTER",
+      "path": "04_Architecture_Landscape/Matriz_Business_Interaction_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MATRIZ-DATAENTITY-BUSINESSFUNCTION-MININTER",
+      "path": "04_Architecture_Landscape/Matriz_DataEntity_BusinessFunction_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MATRIZ-SYSTEM-DATA-MININTER",
+      "path": "04_Architecture_Landscape/Matriz_System_Data_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "MATRIZ-SYSTEM-FUNCTION-MININTER",
+      "path": "04_Architecture_Landscape/Matriz_System_Function_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Fase B",
+      "artifactId": "B-PROC-001",
+      "path": "04_Architecture_Landscape/Procesos_Criticos_Seguridad.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PRODUCT-LIFECYCLE-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Product_Lifecycle_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PRODUCT-LIFECYCLE-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/Product_Lifecycle_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PRODUCT-LIFECYCLE-DIAGRAM-MININTER-3",
+      "path": "04_Architecture_Landscape/Product_Lifecycle_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "04-README",
+      "path": "04_Architecture_Landscape/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "README-04-FASE-D-ARQUITECTURA-TECNOLOGICA",
+      "path": "04_Architecture_Landscape/README_04_Fase_D_Arquitectura_Tecnologica_3_Documentos_de_Soporte.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "04-SISTEMA-MATRIZ-DE-DATOS-MININTER",
+      "path": "04_Architecture_Landscape/Sistema - Matriz de Datos_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SYSTEM-USE-CASE-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/System_Use_Case_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SYSTEM-USE-CASE-DIAGRAM-MININTER-2",
+      "path": "04_Architecture_Landscape/System_Use_Case_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SYSTEM-USE-CASE-DIAGRAM-MININTER-3",
+      "path": "04_Architecture_Landscape/System_Use_Case_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SYSTEM-USE-CASE-DIAGRAM-MININTER-4",
+      "path": "04_Architecture_Landscape/System_Use_Case_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "TOGAF9-DATAENTITY-DATACOMPONENT-MININTER",
+      "path": "04_Architecture_Landscape/TOGAF9_DataEntity_DataComponent_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "STD-CAT-001",
+      "path": "05_Standards_Information_Base/Catalogo_Estandares.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "D-TEC-CAT-001-TECHNOLOGY-STANDARDS",
+      "path": "05_Standards_Information_Base/D-TEC-CAT-001_Technology_Standards_Catalog_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "05-README",
+      "path": "05_Standards_Information_Base/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "COBERTURA-COMPONENTES-TENDENCIAS-AE-MININTER",
+      "path": "06_Reference_Library/Cobertura_Componentes_Tendencias_AE_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "DEEP-RESEARCH-REPORT",
+      "path": "06_Reference_Library/deep-research-report (1).md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "06-INVESTIGACION-DE-LIMITE-DE-ARQUITECT",
+      "path": "06_Reference_Library/investigacion de limite de arquitectura.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "REF-PLA-001",
+      "path": "06_Reference_Library/Plantillas_ADM.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "06-README",
+      "path": "06_Reference_Library/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SUSTENTO-EVIDENCIA-INTERNACIONAL-AE-MININTER",
+      "path": "06_Reference_Library/Sustento_Evidencia_Internacional_AE_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SUSTENTO-VIABILIDAD-COMPONENTES-AE-MININTER",
+      "path": "06_Reference_Library/Sustento_Viabilidad_Componentes_AE_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "06-VALOR-AGREGADO",
+      "path": "06_Reference_Library/VALOR AGREGADO.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A-GOV-MAT-001-RISK-REGISTER",
+      "path": "07_Governance_Log/A-GOV-MAT-001_Risk_Register_Inicial_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A-NEG-MAT-001-BUSINESS-TRANSFORMATION",
+      "path": "07_Governance_Log/A-NEG-MAT-001_Business_Transformation_Readiness_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A-NEG-MAT-002-KPIS-PROPUESTA",
+      "path": "07_Governance_Log/A-NEG-MAT-002_KPIs_Propuesta_Valor_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "A4-COMMUNICATIONS-PLAN-MININTER",
+      "path": "07_Governance_Log/A4_Communications_Plan_MININTER.docx"
+    },
+    {
+      "reportSection": "Fase G",
+      "artifactId": "GOV-CMP-001",
+      "path": "07_Governance_Log/Compliance_Assessment_Checklist.csv"
+    },
+    {
+      "reportSection": "G/H",
+      "artifactId": "GOV-DEC-001",
+      "path": "07_Governance_Log/Decision_Log.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "F2-IMPLEMENTATION-GOVERNANCE-MODEL-MININTER",
+      "path": "07_Governance_Log/F2_Implementation_Governance_Model_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "F3-ARCHITECTURE-CONTRACT-BUSINESS-USERS-MININTER",
+      "path": "07_Governance_Log/F3_Architecture_Contract_Business_Users_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "F4-ARCHITECTURE-CONTRACT-DEVELOPMENT-PARTNERS-MININTER",
+      "path": "07_Governance_Log/F4_Architecture_Contract_Development_Partners_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "G-PIR-DOC-001-POST-IMPLEMENTATION",
+      "path": "07_Governance_Log/G-PIR-DOC-001_Post_Implementation_Review_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "G1-COMPLIANCE-ASSESSMENT-MININTER",
+      "path": "07_Governance_Log/G1_Compliance_Assessment_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "G2-SOLUTION-BUILDING-BLOCKS-MININTER",
+      "path": "07_Governance_Log/G2_Solution_Building_Blocks_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "H-GOV-DOC-001-VALUE-REALIZATION",
+      "path": "07_Governance_Log/H-GOV-DOC-001_Value_Realization_Process_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "H-GOV-MAT-001-MONITORING-AND",
+      "path": "07_Governance_Log/H-GOV-MAT-001_Monitoring_and_Triggers_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "H2-ARCHITECTURE-CHANGE-REQUEST-MININTER",
+      "path": "07_Governance_Log/H2_Architecture_Change_Request_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "H-ARCHITECTURE-CHANGE-MANAGEMENT-MININTER",
+      "path": "07_Governance_Log/H_Architecture_Change_Management_MININTER.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "07-README",
+      "path": "07_Governance_Log/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "STAKEHOLDER-MAP-MATRIX-AE-MININTER",
+      "path": "07_Governance_Log/Stakeholder_Map_Matrix_AE_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "B2-ARCHITECTURE-REQUIREMENTS-SPECIFICATION-MININTER",
+      "path": "08_Requirements_Repository/B2_Architecture_Requirements_Specification_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "H1-REQUIREMENTS-IMPACT-ASSESSMENT-MININTER",
+      "path": "08_Requirements_Repository/H1_Requirements_Impact_Assessment_MININTER.docx"
+    },
+    {
+      "reportSection": "Requirements",
+      "artifactId": "REQ-TRA-001",
+      "path": "08_Requirements_Repository/Matriz_Trazabilidad_Requisitos.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "08-README",
+      "path": "08_Requirements_Repository/README.md"
+    },
+    {
+      "reportSection": "Requirements",
+      "artifactId": "REQ-REP-001",
+      "path": "08_Requirements_Repository/Repositorio_Requisitos.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "REQ-MAT-001-REQUIREMENTS-TRACEABILITY-MATRIX",
+      "path": "08_Requirements_Repository/REQ-MAT-001_Requirements_Traceability_Matrix_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "REQ-REP-001-REQUIREMENTS-REPOSITORY-MININTER",
+      "path": "08_Requirements_Repository/REQ-REP-001_Requirements_Repository_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "E-MIG-MAT-001-CONSOLIDATED-GAPS",
+      "path": "09_Roadmap_Migracion/E-MIG-MAT-001_Consolidated_Gaps_Solutions_Dependencies_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "E-MIG-MAT-002-IMPLEMENTATION-FACTOR",
+      "path": "09_Roadmap_Migracion/E-MIG-MAT-002_Implementation_Factor_Assessment_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "E1-TRANSITION-ARCHITECTURE-MININTER",
+      "path": "09_Roadmap_Migracion/E1_Transition_Architecture_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "E2-IMPLEMENTATION-AND-MIGRATION-PLAN-MININTER",
+      "path": "09_Roadmap_Migracion/E2_Implementation_and_Migration_Plan_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "F-MIG-MAT-001-BUSINESS-VALUE",
+      "path": "09_Roadmap_Migracion/F-MIG-MAT-001_Business_Value_Assessment_MININTER.xlsx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "F-IMPLEMENTATION-MIGRATION-PLAN-MININTER",
+      "path": "09_Roadmap_Migracion/F_Implementation_Migration_Plan_MININTER.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PROJECT-CONTEXT-DIAGRAM-MININTER",
+      "path": "09_Roadmap_Migracion/Project_Context_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PROJECT-CONTEXT-DIAGRAM-MININTER-2",
+      "path": "09_Roadmap_Migracion/Project_Context_Diagram_MININTER.png"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PROJECT-CONTEXT-DIAGRAM-MININTER-3",
+      "path": "09_Roadmap_Migracion/Project_Context_Diagram_MININTER.puml"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PROJECT-CONTEXT-DIAGRAM-MININTER-4",
+      "path": "09_Roadmap_Migracion/Project_Context_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "09-README",
+      "path": "09_Roadmap_Migracion/README.md"
+    },
+    {
+      "reportSection": "Fase E/F",
+      "artifactId": "ROAD-MIG-001",
+      "path": "09_Roadmap_Migracion/Roadmap_Migracion.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "TOGAF-9-BENEFITS-DIAGRAM",
+      "path": "09_Roadmap_Migracion/TOGAF_9_benefits_diagram.docx"
+    },
+    {
+      "reportSection": "Fase E/F",
+      "artifactId": "ROAD-WP-001",
+      "path": "09_Roadmap_Migracion/Work_Packages.csv"
+    },
+    {
+      "reportSection": "Informe",
+      "artifactId": "INF-EXE-001",
+      "path": "10_Informe_Ejecutivo/Informe_Ejecutivo.md"
+    },
+    {
+      "reportSection": "Informe",
+      "artifactId": "INF-TRA-001",
+      "path": "10_Informe_Ejecutivo/Matriz_Trazabilidad_Informe.csv"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "10-README",
+      "path": "10_Informe_Ejecutivo/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "README.md-README",
+      "path": "README.md"
     }
   ]
 }

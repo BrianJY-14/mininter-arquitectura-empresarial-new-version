@@ -1,0 +1,13 @@
+@startuml C-DAT-DIA-001_Data_Lifecycle_Diagram_MININTER
+skinparam backgroundColor #FFFFFF
+title Data Lifecycle — Dato territorial (Fase C-Datos)
+start
+:1. Captura (fuente vía PIDE);
+:2. Validación y anonimización;
+:3. Almacenamiento (Data Lake · clasificado);
+:4. Uso analítico (MAET · agregación);
+:5. Publicación agregada;
+:6. Archivo / retención;
+:7. Depuración / eliminación;
+stop
+@enduml

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="System Use Case - Fase C" id="id-usecase-mininter" version="4.9.0">
+  <folder name="Business" id="f-1" type="business">
+    <element xsi:type="archimate:BusinessRole" name="Analista territorial (DGCS)" id="AN" documentation="Actor del caso de uso"/>
+    <element xsi:type="archimate:BusinessRole" name="DGCS / ONASC (operador)" id="ON" documentation="Actor del caso de uso"/>
+    <element xsi:type="archimate:BusinessRole" name="EA Function (motor MAET)" id="EA" documentation="Actor del caso de uso"/>
+    <element xsi:type="archimate:BusinessRole" name="Alta Dirección / Comité Gob. AE" id="AD" documentation="Actor del caso de uso"/>
+    <element xsi:type="archimate:BusinessRole" name="DGSC / SINASEC" id="SI" documentation="Actor del caso de uso"/>
+    <element xsi:type="archimate:BusinessRole" name="Municipios y regiones" id="MU" documentation="Actor del caso de uso"/>
+    <element xsi:type="archimate:BusinessRole" name="Entidades adscritas / PIDE" id="PI" documentation="Actor del caso de uso"/>
+    <element xsi:type="archimate:BusinessRole" name="Ciudadanía (backlog v1)" id="CI" documentation="Actor del caso de uso"/>
+  </folder>
+  <folder name="Application" id="f-2" type="application">
+    <element xsi:type="archimate:ApplicationFunction" name="Consultar diagnóstico territorial de seguridad" id="UC1" documentation="Caso de uso del sistema (MAET)"/>
+    <element xsi:type="archimate:ApplicationFunction" name="Generar zona de riesgo territorial" id="UC2" documentation="Caso de uso del sistema (MAET)"/>
+    <element xsi:type="archimate:ApplicationFunction" name="Construir escenario de priorización" id="UC3" documentation="Caso de uso del sistema (MAET)"/>
+    <element xsi:type="archimate:ApplicationFunction" name="Publicar reporte de seguimiento SINASEC" id="UC4" documentation="Caso de uso del sistema (MAET)"/>
+    <element xsi:type="archimate:ApplicationFunction" name="Visualizar dashboard / mapa de calor" id="UC5" documentation="Caso de uso del sistema (MAET)"/>
+    <element xsi:type="archimate:ApplicationFunction" name="Ingestar datos vía PIDE" id="UC6" documentation="Caso de uso del sistema (MAET)"/>
+    <element xsi:type="archimate:ApplicationFunction" name="Gestionar gobierno de datos (calidad, linaje)" id="UC7" documentation="Caso de uso del sistema (MAET)"/>
+    <element xsi:type="archimate:ApplicationFunction" name="Publicar datos abiertos / alerta ciudadana (backlog)" id="UC8" documentation="Caso de uso del sistema (MAET)"/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:AssociationRelationship" id="r0" source="AN" target="UC1"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r1" source="AN" target="UC2"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r2" source="AN" target="UC3"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r3" source="AN" target="UC5"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r4" source="ON" target="UC1"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r5" source="ON" target="UC3"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r6" source="ON" target="UC4"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r7" source="EA" target="UC2"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r8" source="EA" target="UC7"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r9" source="AD" target="UC1"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r10" source="AD" target="UC3"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r11" source="AD" target="UC5"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r12" source="SI" target="UC4"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r13" source="SI" target="UC2"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r14" source="MU" target="UC4"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r15" source="MU" target="UC5"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r16" source="PI" target="UC6"/>
+    <element xsi:type="archimate:AssociationRelationship" id="r17" source="CI" target="UC8"/>
+    <element xsi:type="archimate:AssociationRelationship" id="ri0" source="UC1" target="UC6" name="«include»"/>
+    <element xsi:type="archimate:AssociationRelationship" id="ri1" source="UC2" target="UC6" name="«include»"/>
+    <element xsi:type="archimate:AssociationRelationship" id="ri2" source="UC3" target="UC2" name="«include»"/>
+    <element xsi:type="archimate:AssociationRelationship" id="ri3" source="UC4" target="UC5" name="«extend»"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="System Use Case Diagram" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-AN" archimateElement="AN">
+        <bounds x="20" y="341" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-AN" target="do-UC1" archimateRelationship="r0"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-AN" target="do-UC2" archimateRelationship="r1"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-AN" target="do-UC3" archimateRelationship="r2"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-AN" target="do-UC5" archimateRelationship="r3"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ON" archimateElement="ON">
+        <bounds x="20" y="582" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-ON" target="do-UC1" archimateRelationship="r4"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-ON" target="do-UC3" archimateRelationship="r5"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-ON" target="do-UC4" archimateRelationship="r6"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-EA" archimateElement="EA">
+        <bounds x="328" y="116" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-EA" target="do-UC2" archimateRelationship="r7"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-EA" target="do-UC7" archimateRelationship="r8"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-AD" archimateElement="AD">
+        <bounds x="20" y="484" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-AD" target="do-UC1" archimateRelationship="r9"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-AD" target="do-UC3" archimateRelationship="r10"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-AD" target="do-UC5" archimateRelationship="r11"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SI" archimateElement="SI">
+        <bounds x="50" y="697" width="168" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-SI" target="do-UC4" archimateRelationship="r12"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-SI" target="do-UC2" archimateRelationship="r13"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-MU" archimateElement="MU">
+        <bounds x="23" y="830" width="223" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-14" source="do-MU" target="do-UC4" archimateRelationship="r14"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-15" source="do-MU" target="do-UC5" archimateRelationship="r15"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-PI" archimateElement="PI">
+        <bounds x="637" y="393" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-16" source="do-PI" target="do-UC6" archimateRelationship="r16"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-CI" archimateElement="CI">
+        <bounds x="20" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-17" source="do-CI" target="do-UC8" archimateRelationship="r17"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC1" archimateElement="UC1" targetConnections="conn-0 conn-4 conn-9">
+        <bounds x="328" y="484" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-18" source="do-UC1" target="do-UC6" archimateRelationship="ri0" name="«include»"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC2" archimateElement="UC2" targetConnections="conn-1 conn-7 conn-13 conn-20">
+        <bounds x="637" y="295" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-19" source="do-UC2" target="do-UC6" archimateRelationship="ri1" name="«include»"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC3" archimateElement="UC3" targetConnections="conn-2 conn-5 conn-10">
+        <bounds x="328" y="387" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-20" source="do-UC3" target="do-UC2" archimateRelationship="ri2" name="«include»"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC4" archimateElement="UC4" targetConnections="conn-6 conn-12 conn-14">
+        <bounds x="328" y="755" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-21" source="do-UC4" target="do-UC5" archimateRelationship="ri3" name="«extend»"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC5" archimateElement="UC5" targetConnections="conn-3 conn-11 conn-15 conn-21">
+        <bounds x="637" y="665" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC6" archimateElement="UC6" targetConnections="conn-16 conn-18 conn-19">
+        <bounds x="946" y="393" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC7" archimateElement="UC7" targetConnections="conn-8">
+        <bounds x="637" y="116" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-UC8" archimateElement="UC8" targetConnections="conn-17">
+        <bounds x="328" y="20" width="230" height="54"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

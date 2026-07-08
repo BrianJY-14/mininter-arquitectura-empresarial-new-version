@@ -1,0 +1,272 @@
+@startuml Class_Diagram_DataModel_MININTER
+' UML Class Diagram — Modelo conceptual/lógico de datos · AE Federada MININTER (Fase C)
+title Diagrama de Clases (Modelo de Datos) — AE Federada MININTER · Fase C (TOGAF)
+hide empty members
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam class{ BackgroundColor #FFFFFF BorderColor #5E7FA6 ArrowColor #555555 }
+skinparam packageStyle rectangle
+
+package "Conceptuales / Normativas" {
+  class "PolíticaSeguridadCiudadana" as POL <<Conceptual>> {
+    +idPolítica
+    +nombre
+    +tipo
+    +estado
+    +vigencia
+  }
+  class "ProgramaSeguridad" as PRG <<Conceptual>> {
+    +idPrograma
+    +objetivo
+    +presupuesto
+  }
+  class "MetaPolítica" as MET <<Conceptual>> {
+    +idMeta
+    +valorBase
+    +valorMeta
+    +unidad
+  }
+  class "IndicadorPolítica" as INP <<Conceptual>> {
+    +idIndicadorPol
+    +fórmula
+    +periodicidad
+  }
+  class "PlanTerritorialSeguridad" as PLT <<Conceptual>> {
+    +idPlan
+    +ámbito
+    +vigencia
+  }
+  class "AcuerdoCoordinación" as ACU <<Conceptual>> {
+    +idAcuerdo
+    +objeto
+    +estado
+  }
+  class "ActorSINASEC" as ACT <<Conceptual>> {
+    +idActor
+    +nombre
+    +tipo
+    +nivel
+  }
+}
+package "Transaccionales / Eventos" {
+  class "IncidenteDelictivo" as INC <<Transactional>> {
+    +idIncidente
+    +fechaHora
+    +ubicación
+    +fuente
+  }
+  class "DenunciaCiudadana" as DEN <<Transactional>> {
+    +idDenuncia
+    +fecha
+    +canal
+    +estado
+  }
+  class "EventoVideovigilancia" as EVV <<Transactional>> {
+    +idEvento
+    +fechaHora
+    +tipoEvento
+    +ubicación
+  }
+  class "EmergenciaIncendioAgregada" as AGE <<Transactional>> {
+    +periodo
+    +territorio
+    +total
+  }
+  class "MovimientoMigratorioAgregado" as AGM <<Transactional>> {
+    +periodo
+    +territorio
+    +total
+  }
+  class "FiscalizaciónArmasAgregada" as AGF <<Transactional>> {
+    +periodo
+    +territorio
+    +total
+  }
+  class "MediciónTerritorial" as MTE <<Transactional>> {
+    +valor
+  }
+}
+package "Referenciales / Geoespaciales" {
+  class "UnidadTerritorial" as UNT <<Reference>> {
+    +ubigeo
+    +nombre
+    +nivel
+  }
+  class "LímiteGeográfico" as LIM <<Reference>> {
+    +geometría
+    +sistemaRef
+  }
+  class "InfraestructuraSeguridad" as INF <<Reference>> {
+    +idInfra
+    +tipo
+    +ubicación
+  }
+  class "VariableSociodemográfica" as VSD <<Reference>> {
+    +idVariable
+    +nombre
+    +tipo
+  }
+  class "PeriodoEstadístico" as PER <<Reference>> {
+    +idPeriodo
+    +año
+    +trimestre
+  }
+  class "TipoDelito" as TDE <<Reference>> {
+    +idTipo
+    +nombre
+  }
+  class "EntidadSector" as ENS <<Reference>> {
+    +idEntidad
+    +nombre
+  }
+  class "IndicadorSeguridad" as IND <<Reference>> {
+    +idIndicador
+    +fórmula
+    +periodicidad
+  }
+}
+package "Analíticas derivadas" {
+  class "SnapshotCapacidadPNP" as SNP <<Analytical>> {
+    +periodo
+    +efectivosAgregados
+    +cobertura
+  }
+  class "ZonaRiesgoTerritorial" as ZON <<Analytical>> {
+    +idZona
+    +índiceRiesgo
+    +nivel
+    +periodo
+  }
+  class "PatrónTerritorialIncidencia" as PAT <<Analytical>> {
+    +idPatrón
+    +tipoPatrón
+    +ventanaTemporal
+  }
+  class "EscenarioPriorización" as ESC <<Analytical>> {
+    +idEscenario
+    +criterios
+    +prioridad
+  }
+  class "ValorIndicadorSeguridad" as VIS <<Analytical>> {
+    +valor
+    +periodo
+  }
+  class "SerieHistóricaIndicador" as SHI <<Analytical>> {
+    +desde
+    +hasta
+  }
+  class "EvaluaciónPolítica" as EVP <<Analytical>> {
+    +idEvaluación
+    +método
+    +resultado
+  }
+}
+package "Productos de Información" {
+  class "DiagnósticoTerritorialSeguridad" as DGT <<Analytical>> {
+    +idDiagnóstico
+    +fecha
+    +ámbito
+  }
+  class "ReporteSeguimientoSINASEC" as RSN <<Analytical>> {
+    +idReporte
+    +periodo
+    +ámbito
+  }
+  class "AlertaCiudadana" as ALC <<Analytical>> <<backlog v1>> {
+    +idAlerta
+    +nivel
+    +zona
+  }
+}
+package "Gobierno, Trazabilidad e Interoperabilidad" {
+  class "FuenteDatosExterna" as FDE <<Governance>> {
+    +idFuente
+    +entidadProveedora
+    +tipoDato
+  }
+  class "AcuerdoInteroperabilidad" as AIN <<Governance>> {
+    +idAcuerdoInt
+    +finalidad
+    +vigencia
+  }
+  class "ServicioInteroperabilidad" as SIN <<Governance>> {
+    +endpoint
+    +operación
+    +protocolo
+  }
+  class "OficialDatosPersonales" as ODP <<Governance>> {
+    +idOficial
+    +designación
+  }
+  class "BancoDatosPersonales" as BDP <<Governance>> {
+    +idBanco
+    +finalidad
+    +registroANPD
+  }
+  class "BitácoraAuditoria" as BIT <<Governance>> {
+    +idBitácora
+    +timestamp
+    +evento
+    +usuario
+  }
+  class "UsuarioSistema" as USR <<Governance>> {
+    +idUsuario
+    +identidad
+  }
+  class "Rol" as ROL <<Governance>> {
+    +idRol
+    +nombre
+  }
+  class "Permiso" as PRM <<Governance>> {
+    +idPermiso
+    +recurso
+    +operación
+  }
+}
+
+POL "1" *-- "0..*" PRG
+PRG "1" *-- "1..*" MET
+MET "1" -- "1..*" INP : mide
+PLT "0..*" -- "1" ACT : formula
+ACU "0..*" -- "1..*" ACT : suscribe
+INC "0..*" -- "1" TDE : clasifica
+INC "0..*" -- "1" UNT : ocurre en
+DEN "0..*" -- "0..1" INC : asociada
+EVV "0..*" -- "1" UNT : ubicado en
+UNT "1" *-- "0..1" LIM
+UNT "1" -- "0..*" INF : contiene
+MTE "0..*" -- "1" VSD
+MTE "0..*" -- "1" UNT
+MTE "0..*" -- "1" PER
+ZON "0..*" -- "1" UNT : clasifica
+ZON ..> INC : «derive»
+PAT ..> INC : «derive»
+ESC ..> ZON : «derive»
+ESC ..> PAT : «derive»
+VIS "0..*" -- "1" IND
+VIS "0..*" -- "1" UNT
+VIS "0..*" -- "1" PER
+SHI "1" o-- "1..*" VIS
+SNP "0..*" -- "1" UNT : agregado por
+EVP ..> VIS : «derive»
+EVP "0..*" -- "1" POL : evalúa
+DGT ..> ZON : «derive»
+DGT ..> IND : usa
+RSN ..> VIS : «derive»
+ALC ..> ZON : «derive»
+FDE "1" *-- "0..*" SIN
+AIN "0..*" -- "1" FDE : gobierna
+FDE "0..*" -- "0..1" ENS : pertenece a
+INC ..> FDE : «origen»
+BDP "0..*" -- "1" ODP : responsable
+USR "0..*" -- "0..*" ROL : asignado
+ROL "0..*" -- "0..*" PRM : otorga
+BIT ..> USR : registra
+
+note as N1
+  Restricciones de datos (Fase C):
+  • Modelo territorial (zonas), no de personas — DS 115-2025-PCM
+  • Geolocalización = dato personal: minimización — Ley 29733 / DS 016-2024-JUS
+  • Publicación solo agregada y anonimizada — Ley 27806
+end note
+@enduml

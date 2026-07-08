@@ -1,0 +1,43 @@
+@startuml Solution_Concept_Diagram_MININTER
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+title Solution Concept Diagram — AE Federada MININTER (Fase A)
+
+rectangle "Canales de entrega" as B1 {
+  rectangle "Portal de rectoría" as c1
+  rectangle "Tableros / Mapa de calor" as c2
+  rectangle "Reportes SINASEC" as c3
+  rectangle "Datos abiertos (backlog)" as c4
+}
+rectangle "Servicios de negocio (rectoría)" as B2 {
+  rectangle "Diagnóstico territorial" as s1
+  rectangle "Zona de riesgo territorial" as s2
+  rectangle "Escenario de priorización" as s3
+  rectangle "Seguimiento SINASEC" as s4
+}
+rectangle "Núcleo analítico" as B3 {
+  rectangle "MAET — Motor de Analítica Estratégica Territorial" as m1
+}
+rectangle "Integración / plataforma (middleware)" as B4 {
+  rectangle "Bus PIDE / API Gateway" as i1
+  rectangle "Data Lake federado" as i2
+  rectangle "Gobierno de datos" as i3
+}
+rectangle "Fuentes de datos (vía PIDE)" as B5 {
+  rectangle "PNP / SIDPOL" as f1
+  rectangle "Migraciones" as f2
+  rectangle "SUCAMEC" as f3
+  rectangle "INBP" as f4
+  rectangle "INEI" as f5
+  rectangle "Gobiernos locales" as f6
+}
+rectangle "Habilitadores transversales" as BT {
+  rectangle "Gobernanza de AE (Comité · Board · EA Function)" as t1
+  rectangle "SGSI / Seguridad de la información" as t2
+  rectangle "Marco normativo (IA responsable · protección de datos)" as t3
+}
+f1 --> i1 : vía PIDE
+i2 --> m1 : alimenta
+m1 --> s1 : provee
+s1 --> c1 : expone
+@enduml
