@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Value Chain - Fase A" id="id-valuechain" version="4.9.0">
+  <folder name="Business" id="f-1" type="business">
+    <element xsi:type="archimate:BusinessProcess" name="1. Recopilación de información (M01.03.01.01)" id="VC1" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="2. Procesamiento y sistematización (M01.03.01.02)" id="VC2" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="3. Elaboración de herramientas analíticas (M01.03.01.03)" id="VC3" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="4. Análisis de la información (M01.03.02.01)" id="VC4" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="5. Difusión e inteligencia para la política (Reportes/Dashboards)" id="VC5" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="Gobierno de datos (calidad, linaje, protección — DGIS)" id="S1" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="Interoperabilidad y plataforma (PIDE / data lake — OGTIC)" id="S2" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="Gobernanza de AE y seguridad (Comité/Board/EA Function · SGSI/CSIRT)" id="S3" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="Marco normativo y cumplimiento (IA responsable · datos personales)" id="S4" documentation=""/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:TriggeringRelationship" id="vc1" source="VC1" target="VC2"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="vc2" source="VC2" target="VC3"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="vc3" source="VC3" target="VC4"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="vc4" source="VC4" target="VC5"/>
+    <element xsi:type="archimate:ServingRelationship" id="s10" source="S1" target="VC1" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s11" source="S1" target="VC3" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s12" source="S1" target="VC5" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s13" source="S2" target="VC1" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s14" source="S2" target="VC3" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s15" source="S2" target="VC5" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s16" source="S3" target="VC1" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s17" source="S3" target="VC3" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s18" source="S3" target="VC5" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s19" source="S4" target="VC1" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s20" source="S4" target="VC3" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="s21" source="S4" target="VC5" name="habilita"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Value Chain" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-VC1" archimateElement="VC1" targetConnections="conn-4 conn-7 conn-10 conn-13">
+        <bounds x="328" y="285" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-VC1" target="do-VC2" archimateRelationship="vc1"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-VC2" archimateElement="VC2" targetConnections="conn-0">
+        <bounds x="637" y="285" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-VC2" target="do-VC3" archimateRelationship="vc2"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-VC3" archimateElement="VC3" targetConnections="conn-1 conn-5 conn-8 conn-11 conn-14">
+        <bounds x="946" y="285" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-VC3" target="do-VC4" archimateRelationship="vc3"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-VC4" archimateElement="VC4" targetConnections="conn-2">
+        <bounds x="1255" y="285" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-VC4" target="do-VC5" archimateRelationship="vc4"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-VC5" archimateElement="VC5" targetConnections="conn-3 conn-6 conn-9 conn-12 conn-15">
+        <bounds x="1564" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S1" archimateElement="S1">
+        <bounds x="20" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-S1" target="do-VC1" archimateRelationship="s10" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-S1" target="do-VC3" archimateRelationship="s11" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-S1" target="do-VC5" archimateRelationship="s12" name="habilita"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S2" archimateElement="S2">
+        <bounds x="20" y="193" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-S2" target="do-VC1" archimateRelationship="s13" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-S2" target="do-VC3" archimateRelationship="s14" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-S2" target="do-VC5" archimateRelationship="s15" name="habilita"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S3" archimateElement="S3">
+        <bounds x="20" y="552" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-S3" target="do-VC1" archimateRelationship="s16" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-S3" target="do-VC3" archimateRelationship="s17" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-S3" target="do-VC5" archimateRelationship="s18" name="habilita"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-S4" archimateElement="S4">
+        <bounds x="20" y="377" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-S4" target="do-VC1" archimateRelationship="s19" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-14" source="do-S4" target="do-VC3" archimateRelationship="s20" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-15" source="do-S4" target="do-VC5" archimateRelationship="s21" name="habilita"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

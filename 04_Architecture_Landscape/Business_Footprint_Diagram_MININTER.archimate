@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Business Footprint - Fase B" id="id-footprint" version="4.9.0">
+  <folder name="Business" id="f-1" type="business">
+    <element xsi:type="archimate:BusinessFunction" name="C1 Rectoría y Formulación de Política" id="C1" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C2 Inteligencia Analítica Territorial" id="C2" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C3 Gestión del Conocimiento" id="C3" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C4 Integración e Interoperabilidad" id="C4" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C5 Coordinación SINASEC" id="C5" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C6 Transparencia y Servicio al Ciudadano" id="C6" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C11 Diseño de políticas y planes" id="C11" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C12 Priorización territorial" id="C12" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C13 Evaluación de impacto" id="C13" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C21 Cálculo de zonas de riesgo" id="C21" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C22 Detección de patrones" id="C22" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C23 Escenarios de priorización" id="C23" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C24 Indicadores y series" id="C24" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C31 Recopilación (M01.03.01.01)" id="C31" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C32 Sistematización (.02)" id="C32" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C33 Herramientas analíticas (.03)" id="C33" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C41 Ingesta y ETL" id="C41" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C42 Servicios PIDE / APIs" id="C42" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C43 Data lake federado" id="C43" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C51 Articulación multinivel" id="C51" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C52 Reportes SINASEC" id="C52" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C61 Datos abiertos agregados" id="C61" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C62 Dashboards públicos" id="C62" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C70 Gobierno de datos (data owners · calidad · linaje)" id="C70" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C80 Gobernanza de AE (Comité · Board · EA Function)" id="C80" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="C90 Seguridad de la información (SGSI · CSIRT)" id="C90" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="BF0 Referencial transversal (activos, estándares y restricciones comunes)" id="BF0" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="BF01 Catálogo de Entidades / modelo de datos canónico" id="BF01" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="BF02 Principios de Arquitectura (PP-2) y Repository (PP-5)" id="BF02" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="BF03 Estándares: PIDE · ISO 27001 · REST/OAuth2" id="BF03" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="BF04 Restricciones legales: datos (Ley 29733/DS 016) · IA (DS 115)" id="BF04" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="BF05 Indicadores comunes y contratos de servicio" id="BF05" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="BF06 Activos reutilizables: ONASC · Mapa del Delito · INNOVA" id="BF06" documentation=""/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:CompositionRelationship" id="bf0" source="C1" target="C11"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf1" source="C1" target="C12"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf2" source="C1" target="C13"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf3" source="C2" target="C21"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf4" source="C2" target="C22"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf5" source="C2" target="C23"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf6" source="C2" target="C24"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf7" source="C3" target="C31"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf8" source="C3" target="C32"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf9" source="C3" target="C33"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf10" source="C4" target="C41"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf11" source="C4" target="C42"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf12" source="C4" target="C43"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf13" source="C5" target="C51"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf14" source="C5" target="C52"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf15" source="C6" target="C61"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf16" source="C6" target="C62"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf17" source="BF0" target="BF01"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf18" source="BF0" target="BF02"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf19" source="BF0" target="BF03"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf20" source="BF0" target="BF04"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf21" source="BF0" target="BF05"/>
+    <element xsi:type="archimate:CompositionRelationship" id="bf22" source="BF0" target="BF06"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf100" source="C70" target="C1" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf101" source="C70" target="C2" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf102" source="C70" target="C4" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf103" source="C80" target="C1" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf104" source="C80" target="C2" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf105" source="C80" target="C4" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf106" source="C90" target="C1" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf107" source="C90" target="C2" name="habilita"/>
+    <element xsi:type="archimate:ServingRelationship" id="bf108" source="C90" target="C4" name="habilita"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Business Footprint" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-C1" archimateElement="C1" targetConnections="conn-23 conn-26 conn-29">
+        <bounds x="701" y="152" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-C1" target="do-C11" archimateRelationship="bf0"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-C1" target="do-C12" archimateRelationship="bf1"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-C1" target="do-C13" archimateRelationship="bf2"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C2" archimateElement="C2" targetConnections="conn-24 conn-27 conn-30">
+        <bounds x="1247" y="152" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-C2" target="do-C21" archimateRelationship="bf3"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-C2" target="do-C22" archimateRelationship="bf4"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-C2" target="do-C23" archimateRelationship="bf5"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-C2" target="do-C24" archimateRelationship="bf6"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C3" archimateElement="C3">
+        <bounds x="2261" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-C3" target="do-C31" archimateRelationship="bf7"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-C3" target="do-C32" archimateRelationship="bf8"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-C3" target="do-C33" archimateRelationship="bf9"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C4" archimateElement="C4" targetConnections="conn-25 conn-28 conn-31">
+        <bounds x="1715" y="152" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-C4" target="do-C41" archimateRelationship="bf10"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-C4" target="do-C42" archimateRelationship="bf11"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-C4" target="do-C43" archimateRelationship="bf12"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C5" archimateElement="C5">
+        <bounds x="2936" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-C5" target="do-C51" archimateRelationship="bf13"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-14" source="do-C5" target="do-C52" archimateRelationship="bf14"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C6" archimateElement="C6">
+        <bounds x="3475" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-15" source="do-C6" target="do-C61" archimateRelationship="bf15"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-16" source="do-C6" target="do-C62" archimateRelationship="bf16"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C11" archimateElement="C11" targetConnections="conn-0">
+        <bounds x="20" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C12" archimateElement="C12" targetConnections="conn-1">
+        <bounds x="292" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C13" archimateElement="C13" targetConnections="conn-2">
+        <bounds x="565" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C21" archimateElement="C21" targetConnections="conn-3">
+        <bounds x="1384" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C22" archimateElement="C22" targetConnections="conn-4">
+        <bounds x="1657" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C23" archimateElement="C23" targetConnections="conn-5">
+        <bounds x="838" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C24" archimateElement="C24" targetConnections="conn-6">
+        <bounds x="1111" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C31" archimateElement="C31" targetConnections="conn-7">
+        <bounds x="1988" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C32" archimateElement="C32" targetConnections="conn-8">
+        <bounds x="2261" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C33" archimateElement="C33" targetConnections="conn-9">
+        <bounds x="2534" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C41" archimateElement="C41" targetConnections="conn-10">
+        <bounds x="1930" y="285" width="192" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C42" archimateElement="C42" targetConnections="conn-11">
+        <bounds x="2165" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C43" archimateElement="C43" targetConnections="conn-12">
+        <bounds x="2438" y="285" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C51" archimateElement="C51" targetConnections="conn-13">
+        <bounds x="2807" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C52" archimateElement="C52" targetConnections="conn-14">
+        <bounds x="3081" y="152" width="216" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C61" archimateElement="C61" targetConnections="conn-15">
+        <bounds x="3339" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C62" archimateElement="C62" targetConnections="conn-16">
+        <bounds x="3612" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C70" archimateElement="C70">
+        <bounds x="974" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-23" source="do-C70" target="do-C1" archimateRelationship="bf100" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-24" source="do-C70" target="do-C2" archimateRelationship="bf101" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-25" source="do-C70" target="do-C4" archimateRelationship="bf102" name="habilita"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C80" archimateElement="C80">
+        <bounds x="1247" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-26" source="do-C80" target="do-C1" archimateRelationship="bf103" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-27" source="do-C80" target="do-C2" archimateRelationship="bf104" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-28" source="do-C80" target="do-C4" archimateRelationship="bf105" name="habilita"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-C90" archimateElement="C90">
+        <bounds x="1520" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-29" source="do-C90" target="do-C1" archimateRelationship="bf106" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-30" source="do-C90" target="do-C2" archimateRelationship="bf107" name="habilita"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-31" source="do-C90" target="do-C4" archimateRelationship="bf108" name="habilita"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-BF0" archimateElement="BF0">
+        <bounds x="4567" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-17" source="do-BF0" target="do-BF01" archimateRelationship="bf17"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-18" source="do-BF0" target="do-BF02" archimateRelationship="bf18"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-19" source="do-BF0" target="do-BF03" archimateRelationship="bf19"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-20" source="do-BF0" target="do-BF04" archimateRelationship="bf20"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-21" source="do-BF0" target="do-BF05" archimateRelationship="bf21"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-22" source="do-BF0" target="do-BF06" archimateRelationship="bf22"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-BF01" archimateElement="BF01" targetConnections="conn-17">
+        <bounds x="3885" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-BF02" archimateElement="BF02" targetConnections="conn-18">
+        <bounds x="4158" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-BF03" archimateElement="BF03" targetConnections="conn-19">
+        <bounds x="4431" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-BF04" archimateElement="BF04" targetConnections="conn-20">
+        <bounds x="4704" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-BF05" archimateElement="BF05" targetConnections="conn-21">
+        <bounds x="4977" y="152" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-BF06" archimateElement="BF06" targetConnections="conn-22">
+        <bounds x="5250" y="152" width="230" height="54"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

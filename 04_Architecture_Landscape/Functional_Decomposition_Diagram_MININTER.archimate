@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Functional Decomposition - Fase B" id="id-fdd" version="4.9.0">
+  <folder name="Business" id="f-1" type="business">
+    <element xsi:type="archimate:BusinessFunction" name="AE Federada MININTER · Servicio de Inteligencia Estratégica Territorial" id="ROOT" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D1 Rectoría y Formulación de Política" id="D1" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D2 Inteligencia Analítica Territorial" id="D2" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D3 Gestión del Conocimiento" id="D3" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D4 Integración e Interoperabilidad" id="D4" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D5 Coordinación SINASEC" id="D5" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D6 Transparencia y Servicio al Ciudadano" id="D6" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D7 Gobernanza, Datos y Seguridad" id="D7" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D11 Diseño de políticas y planes" id="D11" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D12 Priorización territorial" id="D12" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D13 Evaluación de impacto" id="D13" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D21 Cálculo de zonas de riesgo" id="D21" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D22 Detección de patrones" id="D22" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D23 Escenarios de priorización" id="D23" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D24 Indicadores y series" id="D24" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D31 Recopilación (M01.03.01.01)" id="D31" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D32 Sistematización (.02)" id="D32" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D33 Herramientas analíticas (.03)" id="D33" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D41 Ingesta y ETL" id="D41" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D42 Servicios PIDE / APIs" id="D42" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D43 Data lake federado" id="D43" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D51 Articulación multinivel" id="D51" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D52 Reportes SINASEC" id="D52" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D61 Datos abiertos agregados" id="D61" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D62 Dashboards públicos" id="D62" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D71 Gobierno de datos" id="D71" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D72 Protección de datos (EIPD)" id="D72" documentation=""/>
+    <element xsi:type="archimate:BusinessFunction" name="D73 Seguridad (SGSI / CSIRT)" id="D73" documentation=""/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:CompositionRelationship" id="fd0" source="ROOT" target="D1"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd1" source="ROOT" target="D2"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd2" source="ROOT" target="D3"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd3" source="ROOT" target="D4"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd4" source="ROOT" target="D5"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd5" source="ROOT" target="D6"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd6" source="ROOT" target="D7"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd7" source="D1" target="D11"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd8" source="D1" target="D12"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd9" source="D1" target="D13"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd10" source="D2" target="D21"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd11" source="D2" target="D22"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd12" source="D2" target="D23"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd13" source="D2" target="D24"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd14" source="D3" target="D31"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd15" source="D3" target="D32"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd16" source="D3" target="D33"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd17" source="D4" target="D41"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd18" source="D4" target="D42"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd19" source="D4" target="D43"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd20" source="D5" target="D51"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd21" source="D5" target="D52"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd22" source="D6" target="D61"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd23" source="D6" target="D62"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd24" source="D7" target="D71"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd25" source="D7" target="D72"/>
+    <element xsi:type="archimate:CompositionRelationship" id="fd26" source="D7" target="D73"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Functional Decomposition" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-ROOT" archimateElement="ROOT">
+        <bounds x="20" y="1086" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-ROOT" target="do-D1" archimateRelationship="fd0"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-ROOT" target="do-D2" archimateRelationship="fd1"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-ROOT" target="do-D3" archimateRelationship="fd2"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-ROOT" target="do-D4" archimateRelationship="fd3"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-ROOT" target="do-D5" archimateRelationship="fd4"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-ROOT" target="do-D6" archimateRelationship="fd5"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-ROOT" target="do-D7" archimateRelationship="fd6"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D1" archimateElement="D1" targetConnections="conn-0">
+        <bounds x="328" y="166" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-D1" target="do-D11" archimateRelationship="fd7"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-D1" target="do-D12" archimateRelationship="fd8"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-D1" target="do-D13" archimateRelationship="fd9"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D2" archimateElement="D2" targetConnections="conn-1">
+        <bounds x="328" y="504" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-D2" target="do-D21" archimateRelationship="fd10"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-D2" target="do-D22" archimateRelationship="fd11"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-D2" target="do-D23" archimateRelationship="fd12"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-D2" target="do-D24" archimateRelationship="fd13"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D3" archimateElement="D3" targetConnections="conn-2">
+        <bounds x="328" y="843" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-14" source="do-D3" target="do-D31" archimateRelationship="fd14"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-15" source="do-D3" target="do-D32" archimateRelationship="fd15"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-16" source="do-D3" target="do-D33" archimateRelationship="fd16"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D4" archimateElement="D4" targetConnections="conn-3">
+        <bounds x="328" y="1086" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-17" source="do-D4" target="do-D41" archimateRelationship="fd17"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-18" source="do-D4" target="do-D42" archimateRelationship="fd18"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-19" source="do-D4" target="do-D43" archimateRelationship="fd19"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D5" archimateElement="D5" targetConnections="conn-4">
+        <bounds x="328" y="1280" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-20" source="do-D5" target="do-D51" archimateRelationship="fd20"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-21" source="do-D5" target="do-D52" archimateRelationship="fd21"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D6" archimateElement="D6" targetConnections="conn-5">
+        <bounds x="328" y="1474" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-22" source="do-D6" target="do-D61" archimateRelationship="fd22"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-23" source="do-D6" target="do-D62" archimateRelationship="fd23"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D7" archimateElement="D7" targetConnections="conn-6">
+        <bounds x="328" y="1716" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-24" source="do-D7" target="do-D71" archimateRelationship="fd24"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-25" source="do-D7" target="do-D72" archimateRelationship="fd25"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-26" source="do-D7" target="do-D73" archimateRelationship="fd26"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D11" archimateElement="D11" targetConnections="conn-7">
+        <bounds x="637" y="20" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D12" archimateElement="D12" targetConnections="conn-8">
+        <bounds x="637" y="116" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D13" archimateElement="D13" targetConnections="conn-9">
+        <bounds x="637" y="213" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D21" archimateElement="D21" targetConnections="conn-10">
+        <bounds x="637" y="310" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D22" archimateElement="D22" targetConnections="conn-11">
+        <bounds x="637" y="408" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D23" archimateElement="D23" targetConnections="conn-12">
+        <bounds x="637" y="504" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D24" archimateElement="D24" targetConnections="conn-13">
+        <bounds x="637" y="601" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D31" archimateElement="D31" targetConnections="conn-14">
+        <bounds x="637" y="698" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D32" archimateElement="D32" targetConnections="conn-15">
+        <bounds x="637" y="796" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D33" archimateElement="D33" targetConnections="conn-16">
+        <bounds x="637" y="893" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D41" archimateElement="D41" targetConnections="conn-17">
+        <bounds x="656" y="989" width="192" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D42" archimateElement="D42" targetConnections="conn-18">
+        <bounds x="637" y="1086" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D43" archimateElement="D43" targetConnections="conn-19">
+        <bounds x="637" y="1183" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D51" archimateElement="D51" targetConnections="conn-20">
+        <bounds x="637" y="1280" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D52" archimateElement="D52" targetConnections="conn-21">
+        <bounds x="645" y="1377" width="216" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D61" archimateElement="D61" targetConnections="conn-22">
+        <bounds x="637" y="1474" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D62" archimateElement="D62" targetConnections="conn-23">
+        <bounds x="637" y="1571" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D71" archimateElement="D71" targetConnections="conn-24">
+        <bounds x="641" y="1668" width="223" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D72" archimateElement="D72" targetConnections="conn-25">
+        <bounds x="637" y="1765" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-D73" archimateElement="D73" targetConnections="conn-26">
+        <bounds x="637" y="1862" width="230" height="54"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

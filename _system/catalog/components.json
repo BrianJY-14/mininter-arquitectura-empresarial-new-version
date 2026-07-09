@@ -105,6 +105,21 @@
     "summary": "# 00_Gestion_Trabajo Administrar la entrega academica, el indice maestro, el glosario, roles, bitacora y control general. ## Componentes iniciales - **GT-IND-001** · `Indice_Maestro_Repositorio.csv` · Lista todos los com"
   },
   {
+    "id": "SINCRONIZACION-ZIP-ARQUITECTURA-MININTER",
+    "name": "Sincronizacion_ZIP_Arquitectura_MININTER.csv",
+    "type": "Catalogo",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "00_Gestion_Trabajo/Sincronizacion_ZIP_Arquitectura_MININTER.csv",
+    "summary": "accion,archivo_zip,ruta_zip,carpeta_destino,ruta_destino,criterio_mapeo,sha256_zip,sha256_previo,tamano_bytes ACTUALIZADO_DESDE_ZIP,GEST-IDX-001_Indice_Maestro_Repositorio_MININTER.xlsx,00_Fase_Preliminar/0_Gestion_Repos"
+  },
+  {
     "id": "A1-ARCHITECTURE-VISION-MININTER",
     "name": "A1_Architecture_Vision_MININTER.docx",
     "type": "Documento",
@@ -298,6 +313,21 @@
     "updatedAt": "2026-07-08",
     "path": "01_BMM_Motivacion/Solution_Concept_Diagram_MININTER.svg",
     "summary": "SC Solution Concept Diagram — AE Federada MININTER (Fase A) cluster_B1 Canales de entrega cluster_B2 Servicios de negocio (rectoría) cluster_B3 Núcleo analítico cluster_B4 Integración / plataforma (middleware) cluster_B5"
+  },
+  {
+    "id": "VALUE-CHAIN-DIAGRAM-MININTER",
+    "name": "Value_Chain_Diagram_MININTER.archimate",
+    "type": "Diagrama",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "01_BMM_Motivacion/Value_Chain_Diagram_MININTER.archimate",
+    "summary": "Artefacto migrado al repositorio documental: Value_Chain_Diagram_MININTER.archimate."
   },
   {
     "id": "VALUE-CHAIN-DIAGRAM-MININTER",
@@ -871,6 +901,21 @@
   },
   {
     "id": "BUSINESS-FOOTPRINT-DIAGRAM-MININTER",
+    "name": "Business_Footprint_Diagram_MININTER.archimate",
+    "type": "Diagrama",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "04_Architecture_Landscape/Business_Footprint_Diagram_MININTER.archimate",
+    "summary": "Artefacto migrado al repositorio documental: Business_Footprint_Diagram_MININTER.archimate."
+  },
+  {
+    "id": "BUSINESS-FOOTPRINT-DIAGRAM-MININTER",
     "name": "Business_Footprint_Diagram_MININTER.png",
     "type": "Diagrama",
     "admPhase": "Transversal",
@@ -898,6 +943,21 @@
     "updatedAt": "2026-07-08",
     "path": "04_Architecture_Landscape/Business_Footprint_Diagram_MININTER.svg",
     "summary": "2026-07-03T19:55:38.531947 image/svg+xml Matplotlib v3.10.9, https://matplotlib.org/ *{stroke-linejoin: round; stroke-linecap: butt}"
+  },
+  {
+    "id": "BUSINESS-SERVICES-INFORMATION-DIAGRAM-MININTER",
+    "name": "Business_Services_Information_Diagram_MININTER.archimate",
+    "type": "Diagrama",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "04_Architecture_Landscape/Business_Services_Information_Diagram_MININTER.archimate",
+    "summary": "Artefacto migrado al repositorio documental: Business_Services_Information_Diagram_MININTER.archimate."
   },
   {
     "id": "BUSINESS-SERVICES-INFORMATION-DIAGRAM-MININTER",
@@ -1365,6 +1425,36 @@
     "summary": "CD Diagrama de Clases (Modelo de Datos) — AE Federada MININTER · Fase C (TOGAF) cluster_0 Conceptuales / Normativas cluster_1 Transaccionales / Eventos cluster_2 Referenciales / Geoespaciales cluster_3 Analíticas derivad"
   },
   {
+    "id": "CLASS-DIAGRAM-DATAMODEL-MININTER-5",
+    "name": "Class_Diagram_DataModel_MININTER.xmi",
+    "type": "Diagrama",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER.xmi",
+    "summary": "Artefacto migrado al repositorio documental: Class_Diagram_DataModel_MININTER.xmi."
+  },
+  {
+    "id": "CLASS-DIAGRAM-DATAMODEL-MININTER-AGRUPADO-PRUEBA",
+    "name": "Class_Diagram_DataModel_MININTER_AGRUPADO_PRUEBA.archimate",
+    "type": "Diagrama",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER_AGRUPADO_PRUEBA.archimate",
+    "summary": "Artefacto migrado al repositorio documental: Class_Diagram_DataModel_MININTER_AGRUPADO_PRUEBA.archimate."
+  },
+  {
     "id": "D-TEC-DOC-001-TECHNOLOGY-ARCHITECTURE",
     "name": "D-TEC-DOC-001_Technology_Architecture_Baseline_MININTER.docx",
     "type": "Documento",
@@ -1666,6 +1756,21 @@
   },
   {
     "id": "FUNCTIONAL-DECOMPOSITION-DIAGRAM-MININTER",
+    "name": "Functional_Decomposition_Diagram_MININTER.archimate",
+    "type": "Diagrama",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "04_Architecture_Landscape/Functional_Decomposition_Diagram_MININTER.archimate",
+    "summary": "Artefacto migrado al repositorio documental: Functional_Decomposition_Diagram_MININTER.archimate."
+  },
+  {
+    "id": "FUNCTIONAL-DECOMPOSITION-DIAGRAM-MININTER",
     "name": "Functional_Decomposition_Diagram_MININTER.png",
     "type": "Diagrama",
     "admPhase": "Transversal",
@@ -1813,6 +1918,21 @@
     "updatedAt": "2026-07-03",
     "path": "04_Architecture_Landscape/Procesos_Criticos_Seguridad.md",
     "summary": "Procesos As-Is y To-Be para seguridad ciudadana."
+  },
+  {
+    "id": "PRODUCT-LIFECYCLE-DIAGRAM-MININTER",
+    "name": "Product_Lifecycle_Diagram_MININTER.archimate",
+    "type": "Diagrama",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "04_Architecture_Landscape/Product_Lifecycle_Diagram_MININTER.archimate",
+    "summary": "Artefacto migrado al repositorio documental: Product_Lifecycle_Diagram_MININTER.archimate."
   },
   {
     "id": "PRODUCT-LIFECYCLE-DIAGRAM-MININTER",
@@ -2025,6 +2145,21 @@
     "summary": "# 05_Standards_Information_Base Definir estandares de negocio, datos, aplicaciones, tecnologia, seguridad e interoperabilidad. ## Componentes iniciales - **STD-CAT-001** · `Catalogo_Estandares.csv` · Estandares regulator"
   },
   {
+    "id": "06-ARTEFACTOS-ARTEFACTS-TEMPLATES",
+    "name": "Artefactos (Artefacts) - Templates.zip",
+    "type": "Artefacto",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "06_Reference_Library/Artefactos (Artefacts) - Templates.zip",
+    "summary": "Artefacto migrado al repositorio documental: Artefactos (Artefacts) - Templates.zip."
+  },
+  {
     "id": "COBERTURA-COMPONENTES-TENDENCIAS-AE-MININTER",
     "name": "Cobertura_Componentes_Tendencias_AE_MININTER.docx",
     "type": "Documento",
@@ -2053,6 +2188,21 @@
     "updatedAt": "2026-07-08",
     "path": "06_Reference_Library/deep-research-report (1).md",
     "summary": "# Restricciones y marcos para una arquitectura empresarial del MININTER ## Qué sí es el problema arquitectónico del MININTER El centro de gravedad de tu arquitectura no debería ser “construir un modelo predictivo policia"
+  },
+  {
+    "id": "06-ENTREGABLES-DELIVERABLES-TEMPLATES",
+    "name": "Entregables (deliverables) - Templates .zip",
+    "type": "Artefacto",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "06_Reference_Library/Entregables (deliverables) - Templates .zip",
+    "summary": "Artefacto migrado al repositorio documental: Entregables (deliverables) - Templates .zip."
   },
   {
     "id": "06-INVESTIGACION-DE-LIMITE-DE-ARQUITECT",
@@ -2280,6 +2430,66 @@
     "summary": "MINISTERIO DEL INTERIOR — MININTER Arquitectura Empresarial Federada Contrato de Arquitectura con Partners de Desarrollo Architecture Contract with Development Partners Deliverable F4 · Fase F — TOGAF 9.2 ADM Nombre del "
   },
   {
+    "id": "G-CHG-FRM-001-CHANGE-REQUESTS",
+    "name": "G-CHG-FRM-001_Change_Requests_MININTER.docx",
+    "type": "Documento",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "07_Governance_Log/G-CHG-FRM-001_Change_Requests_MININTER.docx",
+    "summary": "Template Change Requests Project AE Federada MININTER Client MINISTERIO DEL INTERIOR — MININTER TOGAF ADM 9.2 — Fase G: Gobierno de Implementación Document ID G-CHG-FRM-001 Prepared By Equipo AE MININTER (OGTIC / OGD) Do"
+  },
+  {
+    "id": "G-COM-DOC-001-COMPLIANCE-ASSESSMENTS",
+    "name": "G-COM-DOC-001_Compliance_Assessments_MININTER.docx",
+    "type": "Documento",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "07_Governance_Log/G-COM-DOC-001_Compliance_Assessments_MININTER.docx",
+    "summary": "Template Compliance Assessments Project AE Federada MININTER Client MINISTERIO DEL INTERIOR — MININTER TOGAF ADM 9.2 — Fase G: Gobierno de Implementación Document ID G-COM-DOC-001 Prepared By Equipo AE MININTER (OGTIC / "
+  },
+  {
+    "id": "G-CON-DOC-001-ARCHITECTURE-CONTRACTS",
+    "name": "G-CON-DOC-001_Architecture_Contracts_MININTER.docx",
+    "type": "Documento",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "07_Governance_Log/G-CON-DOC-001_Architecture_Contracts_MININTER.docx",
+    "summary": "Template Architecture Contracts Project AE Federada MININTER Client MINISTERIO DEL INTERIOR — MININTER TOGAF ADM 9.2 — Fase G: Gobierno de Implementación Document ID G-CON-DOC-001 Prepared By Equipo AE MININTER (OGTIC / "
+  },
+  {
+    "id": "G-GOV-DOC-001-IMPLEMENTATION-GOVERNANCE",
+    "name": "G-GOV-DOC-001_Implementation_Governance_Model_MININTER.docx",
+    "type": "Documento",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "07_Governance_Log/G-GOV-DOC-001_Implementation_Governance_Model_MININTER.docx",
+    "summary": "Template Implementation Governance Model Project AE Federada MININTER Client MINISTERIO DEL INTERIOR — MININTER TOGAF ADM 9.2 — Fase G: Gobierno de Implementación Document ID G-GOV-DOC-001 Prepared By Equipo AE MININTER "
+  },
+  {
     "id": "G-PIR-DOC-001-POST-IMPLEMENTATION",
     "name": "G-PIR-DOC-001_Post_Implementation_Review_MININTER.docx",
     "type": "Documento",
@@ -2293,6 +2503,21 @@
     "updatedAt": "2026-07-08",
     "path": "07_Governance_Log/G-PIR-DOC-001_Post_Implementation_Review_MININTER.docx",
     "summary": "Template Post-Implementation Review Project AE Federada MININTER Client MINISTERIO DEL INTERIOR — MININTER TOGAF ADM 9.2 — Fase G: Gobierno de Implementación Document ID G-PIR-DOC-001 Prepared By Equipo AE MININTER (OGTI"
+  },
+  {
+    "id": "G-SBB-DOC-001-SOLUTION-BUILDING",
+    "name": "G-SBB-DOC-001_Solution_Building_Blocks_MININTER.docx",
+    "type": "Documento",
+    "admPhase": "Transversal",
+    "domain": "Repositorio",
+    "version": "v1.0",
+    "status": "Migrado",
+    "owner": "Equipo AE",
+    "source": "arquitectura empresarial del mininter trabajo",
+    "relation": "Repositorio documental MININTER y trazabilidad ADM",
+    "updatedAt": "2026-07-09",
+    "path": "07_Governance_Log/G-SBB-DOC-001_Solution_Building_Blocks_MININTER.docx",
+    "summary": "Template Solution Building Blocks Project AE Federada MININTER Client MINISTERIO DEL INTERIOR — MININTER TOGAF ADM 9.2 — Fase G: Gobierno de Implementación Document ID G-SBB-DOC-001 Prepared By Equipo AE MININTER (OGTIC "
   },
   {
     "id": "G1-COMPLIANCE-ASSESSMENT-MININTER",

@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1">
+ <uml:Model xmi:id="MODEL" name="Modelo de Datos MININTER - Fase C">
+  <packagedElement xmi:type="uml:Package" xmi:id="pkg1" name="Conceptuales / Normativas">
+     <packagedElement xmi:type="uml:Class" xmi:id="cls1" name="PolíticaSeguridadCiudadana">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls1_st" body="&#171;Conceptual&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr1" name="idPolítica" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr2" name="nombre" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr3" name="tipo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr4" name="estado" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr5" name="vigencia" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls2" name="ProgramaSeguridad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls2_st" body="&#171;Conceptual&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr6" name="idPrograma" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr7" name="objetivo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr8" name="presupuesto" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls3" name="MetaPolítica">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls3_st" body="&#171;Conceptual&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr9" name="idMeta" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr10" name="valorBase" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr11" name="valorMeta" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr12" name="unidad" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls4" name="IndicadorPolítica">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls4_st" body="&#171;Conceptual&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr13" name="idIndicadorPol" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr14" name="fórmula" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr15" name="periodicidad" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls5" name="PlanTerritorialSeguridad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls5_st" body="&#171;Conceptual&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr16" name="idPlan" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr17" name="ámbito" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr18" name="vigencia" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls6" name="AcuerdoCoordinación">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls6_st" body="&#171;Conceptual&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr19" name="idAcuerdo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr20" name="objeto" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr21" name="estado" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls7" name="ActorSINASEC">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls7_st" body="&#171;Conceptual&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr22" name="idActor" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr23" name="nombre" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr24" name="tipo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr25" name="nivel" visibility="public"/>
+     </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="pkg2" name="Transaccionales / Eventos">
+     <packagedElement xmi:type="uml:Class" xmi:id="cls8" name="IncidenteDelictivo">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls8_st" body="&#171;Transactional&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr26" name="idIncidente" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr27" name="fechaHora" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr28" name="ubicación" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr29" name="fuente" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls9" name="DenunciaCiudadana">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls9_st" body="&#171;Transactional&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr30" name="idDenuncia" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr31" name="fecha" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr32" name="canal" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr33" name="estado" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls10" name="EventoVideovigilancia">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls10_st" body="&#171;Transactional&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr34" name="idEvento" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr35" name="fechaHora" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr36" name="tipoEvento" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr37" name="ubicación" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls11" name="EmergenciaIncendioAgregada">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls11_st" body="&#171;Transactional&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr38" name="periodo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr39" name="territorio" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr40" name="total" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls12" name="MovimientoMigratorioAgregado">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls12_st" body="&#171;Transactional&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr41" name="periodo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr42" name="territorio" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr43" name="total" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls13" name="FiscalizaciónArmasAgregada">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls13_st" body="&#171;Transactional&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr44" name="periodo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr45" name="territorio" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr46" name="total" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls14" name="MediciónTerritorial">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls14_st" body="&#171;Transactional&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr47" name="valor" visibility="public"/>
+     </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="pkg3" name="Referenciales / Geoespaciales">
+     <packagedElement xmi:type="uml:Class" xmi:id="cls15" name="UnidadTerritorial">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls15_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr48" name="ubigeo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr49" name="nombre" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr50" name="nivel" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls16" name="LímiteGeográfico">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls16_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr51" name="geometría" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr52" name="sistemaRef" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls17" name="InfraestructuraSeguridad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls17_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr53" name="idInfra" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr54" name="tipo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr55" name="ubicación" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls18" name="VariableSociodemográfica">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls18_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr56" name="idVariable" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr57" name="nombre" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr58" name="tipo" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls19" name="PeriodoEstadístico">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls19_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr59" name="idPeriodo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr60" name="año" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr61" name="trimestre" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls20" name="TipoDelito">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls20_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr62" name="idTipo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr63" name="nombre" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls21" name="EntidadSector">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls21_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr64" name="idEntidad" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr65" name="nombre" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls22" name="IndicadorSeguridad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls22_st" body="&#171;Reference&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr66" name="idIndicador" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr67" name="fórmula" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr68" name="periodicidad" visibility="public"/>
+     </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="pkg4" name="Analíticas derivadas">
+     <packagedElement xmi:type="uml:Class" xmi:id="cls23" name="SnapshotCapacidadPNP">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls23_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr69" name="periodo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr70" name="efectivosAgregados" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr71" name="cobertura" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls24" name="ZonaRiesgoTerritorial">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls24_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr72" name="idZona" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr73" name="índiceRiesgo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr74" name="nivel" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr75" name="periodo" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls25" name="PatrónTerritorialIncidencia">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls25_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr76" name="idPatrón" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr77" name="tipoPatrón" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr78" name="ventanaTemporal" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls26" name="EscenarioPriorización">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls26_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr79" name="idEscenario" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr80" name="criterios" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr81" name="prioridad" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls27" name="ValorIndicadorSeguridad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls27_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr82" name="valor" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr83" name="periodo" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls28" name="SerieHistóricaIndicador">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls28_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr84" name="desde" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr85" name="hasta" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls29" name="EvaluaciónPolítica">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls29_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr86" name="idEvaluación" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr87" name="método" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr88" name="resultado" visibility="public"/>
+     </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="pkg5" name="Productos de Información">
+     <packagedElement xmi:type="uml:Class" xmi:id="cls30" name="DiagnósticoTerritorialSeguridad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls30_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr89" name="idDiagnóstico" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr90" name="fecha" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr91" name="ámbito" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls31" name="ReporteSeguimientoSINASEC">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls31_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr92" name="idReporte" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr93" name="periodo" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr94" name="ámbito" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls32" name="AlertaCiudadana">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls32_st" body="&#171;Analytical&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr95" name="idAlerta" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr96" name="nivel" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr97" name="zona" visibility="public"/>
+     </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="pkg6" name="Gobierno, Trazabilidad e Interoperabilidad">
+     <packagedElement xmi:type="uml:Class" xmi:id="cls33" name="FuenteDatosExterna">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls33_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr98" name="idFuente" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr99" name="entidadProveedora" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr100" name="tipoDato" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls34" name="AcuerdoInteroperabilidad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls34_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr101" name="idAcuerdoInt" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr102" name="finalidad" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr103" name="vigencia" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls35" name="ServicioInteroperabilidad">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls35_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr104" name="endpoint" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr105" name="operación" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr106" name="protocolo" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls36" name="OficialDatosPersonales">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls36_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr107" name="idOficial" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr108" name="designación" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls37" name="BancoDatosPersonales">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls37_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr109" name="idBanco" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr110" name="finalidad" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr111" name="registroANPD" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls38" name="BitácoraAuditoria">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls38_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr112" name="idBitácora" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr113" name="timestamp" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr114" name="evento" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr115" name="usuario" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls39" name="UsuarioSistema">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls39_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr116" name="idUsuario" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr117" name="identidad" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls40" name="Rol">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls40_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr118" name="idRol" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr119" name="nombre" visibility="public"/>
+     </packagedElement>
+     <packagedElement xmi:type="uml:Class" xmi:id="cls41" name="Permiso">
+      <ownedComment xmi:type="uml:Comment" xmi:id="cls41_st" body="&#171;Governance&#187;"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr120" name="idPermiso" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr121" name="recurso" visibility="public"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="attr122" name="operación" visibility="public"/>
+     </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as1" name="">
+   <memberEnd xmi:idref="end1A"/>
+   <memberEnd xmi:idref="end1B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end1A" type="cls1" association="as1" aggregation="composite"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end1B" type="cls2" association="as1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as2" name="">
+   <memberEnd xmi:idref="end2A"/>
+   <memberEnd xmi:idref="end2B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end2A" type="cls2" association="as2" aggregation="composite"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end2B" type="cls3" association="as2"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as3" name="mide">
+   <memberEnd xmi:idref="end3A"/>
+   <memberEnd xmi:idref="end3B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end3A" type="cls3" association="as3"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end3B" type="cls4" association="as3"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as4" name="formula">
+   <memberEnd xmi:idref="end4A"/>
+   <memberEnd xmi:idref="end4B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end4A" type="cls5" association="as4"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end4B" type="cls7" association="as4"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as5" name="suscribe">
+   <memberEnd xmi:idref="end5A"/>
+   <memberEnd xmi:idref="end5B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end5A" type="cls6" association="as5"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end5B" type="cls7" association="as5"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as6" name="clasifica">
+   <memberEnd xmi:idref="end6A"/>
+   <memberEnd xmi:idref="end6B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end6A" type="cls8" association="as6"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end6B" type="cls20" association="as6"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as7" name="ocurre en">
+   <memberEnd xmi:idref="end7A"/>
+   <memberEnd xmi:idref="end7B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end7A" type="cls8" association="as7"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end7B" type="cls15" association="as7"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as8" name="asociada">
+   <memberEnd xmi:idref="end8A"/>
+   <memberEnd xmi:idref="end8B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end8A" type="cls9" association="as8"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end8B" type="cls8" association="as8"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as9" name="ubicado en">
+   <memberEnd xmi:idref="end9A"/>
+   <memberEnd xmi:idref="end9B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end9A" type="cls10" association="as9"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end9B" type="cls15" association="as9"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as10" name="">
+   <memberEnd xmi:idref="end10A"/>
+   <memberEnd xmi:idref="end10B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end10A" type="cls15" association="as10" aggregation="composite"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end10B" type="cls16" association="as10"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as11" name="contiene">
+   <memberEnd xmi:idref="end11A"/>
+   <memberEnd xmi:idref="end11B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end11A" type="cls15" association="as11"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end11B" type="cls17" association="as11"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as12" name="">
+   <memberEnd xmi:idref="end12A"/>
+   <memberEnd xmi:idref="end12B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end12A" type="cls14" association="as12"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end12B" type="cls18" association="as12"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as13" name="">
+   <memberEnd xmi:idref="end13A"/>
+   <memberEnd xmi:idref="end13B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end13A" type="cls14" association="as13"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end13B" type="cls15" association="as13"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as14" name="">
+   <memberEnd xmi:idref="end14A"/>
+   <memberEnd xmi:idref="end14B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end14A" type="cls14" association="as14"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end14B" type="cls19" association="as14"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as15" name="clasifica">
+   <memberEnd xmi:idref="end15A"/>
+   <memberEnd xmi:idref="end15B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end15A" type="cls24" association="as15"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end15B" type="cls15" association="as15"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep16" name="derive" client="cls24" supplier="cls8"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep17" name="derive" client="cls25" supplier="cls8"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep18" name="derive" client="cls26" supplier="cls24"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep19" name="derive" client="cls26" supplier="cls25"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="as20" name="">
+   <memberEnd xmi:idref="end20A"/>
+   <memberEnd xmi:idref="end20B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end20A" type="cls27" association="as20"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end20B" type="cls22" association="as20"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as21" name="">
+   <memberEnd xmi:idref="end21A"/>
+   <memberEnd xmi:idref="end21B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end21A" type="cls27" association="as21"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end21B" type="cls15" association="as21"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as22" name="">
+   <memberEnd xmi:idref="end22A"/>
+   <memberEnd xmi:idref="end22B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end22A" type="cls27" association="as22"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end22B" type="cls19" association="as22"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as23" name="">
+   <memberEnd xmi:idref="end23A"/>
+   <memberEnd xmi:idref="end23B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end23A" type="cls28" association="as23" aggregation="shared"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end23B" type="cls27" association="as23"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as24" name="agregado por">
+   <memberEnd xmi:idref="end24A"/>
+   <memberEnd xmi:idref="end24B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end24A" type="cls23" association="as24"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end24B" type="cls15" association="as24"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep25" name="derive" client="cls29" supplier="cls27"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="as26" name="evalúa">
+   <memberEnd xmi:idref="end26A"/>
+   <memberEnd xmi:idref="end26B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end26A" type="cls29" association="as26"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end26B" type="cls1" association="as26"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep27" name="derive" client="cls30" supplier="cls24"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep28" name="usa" client="cls30" supplier="cls22"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep29" name="derive" client="cls31" supplier="cls27"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep30" name="derive" client="cls32" supplier="cls24"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="as31" name="">
+   <memberEnd xmi:idref="end31A"/>
+   <memberEnd xmi:idref="end31B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end31A" type="cls33" association="as31" aggregation="composite"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end31B" type="cls35" association="as31"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as32" name="gobierna">
+   <memberEnd xmi:idref="end32A"/>
+   <memberEnd xmi:idref="end32B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end32A" type="cls34" association="as32"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end32B" type="cls33" association="as32"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as33" name="pertenece a">
+   <memberEnd xmi:idref="end33A"/>
+   <memberEnd xmi:idref="end33B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end33A" type="cls33" association="as33"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end33B" type="cls21" association="as33"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep34" name="origen" client="cls8" supplier="cls33"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="as35" name="responsable">
+   <memberEnd xmi:idref="end35A"/>
+   <memberEnd xmi:idref="end35B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end35A" type="cls37" association="as35"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end35B" type="cls36" association="as35"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as36" name="asignado">
+   <memberEnd xmi:idref="end36A"/>
+   <memberEnd xmi:idref="end36B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end36A" type="cls39" association="as36"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end36B" type="cls40" association="as36"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="as37" name="otorga">
+   <memberEnd xmi:idref="end37A"/>
+   <memberEnd xmi:idref="end37B"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end37A" type="cls40" association="as37"/>
+   <ownedEnd xmi:type="uml:Property" xmi:id="end37B" type="cls41" association="as37"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="dep38" name="registra" client="cls38" supplier="cls39"/>
+ </uml:Model>
+</xmi:XMI>

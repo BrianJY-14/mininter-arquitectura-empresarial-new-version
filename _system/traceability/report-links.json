@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-08T03:11:40.588505+00:00",
+  "generatedAt": "2026-07-09T15:20:32.730421+00:00",
   "links": [
     {
       "reportSection": "Gestion",
@@ -35,6 +35,11 @@
       "reportSection": "Transversal",
       "artifactId": "00-README",
       "path": "00_Gestion_Trabajo/README.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "SINCRONIZACION-ZIP-ARQUITECTURA-MININTER",
+      "path": "00_Gestion_Trabajo/Sincronizacion_ZIP_Arquitectura_MININTER.csv"
     },
     {
       "reportSection": "Transversal",
@@ -100,6 +105,11 @@
       "reportSection": "Transversal",
       "artifactId": "SOLUTION-CONCEPT-DIAGRAM-MININTER-4",
       "path": "01_BMM_Motivacion/Solution_Concept_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "VALUE-CHAIN-DIAGRAM-MININTER",
+      "path": "01_BMM_Motivacion/Value_Chain_Diagram_MININTER.archimate"
     },
     {
       "reportSection": "Transversal",
@@ -294,12 +304,22 @@
     {
       "reportSection": "Transversal",
       "artifactId": "BUSINESS-FOOTPRINT-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Business_Footprint_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "BUSINESS-FOOTPRINT-DIAGRAM-MININTER",
       "path": "04_Architecture_Landscape/Business_Footprint_Diagram_MININTER.png"
     },
     {
       "reportSection": "Transversal",
       "artifactId": "BUSINESS-FOOTPRINT-DIAGRAM-MININTER-2",
       "path": "04_Architecture_Landscape/Business_Footprint_Diagram_MININTER.svg"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "BUSINESS-SERVICES-INFORMATION-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Business_Services_Information_Diagram_MININTER.archimate"
     },
     {
       "reportSection": "Transversal",
@@ -458,6 +478,16 @@
     },
     {
       "reportSection": "Transversal",
+      "artifactId": "CLASS-DIAGRAM-DATAMODEL-MININTER-5",
+      "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER.xmi"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "CLASS-DIAGRAM-DATAMODEL-MININTER-AGRUPADO-PRUEBA",
+      "path": "04_Architecture_Landscape/Class_Diagram_DataModel_MININTER_AGRUPADO_PRUEBA.archimate"
+    },
+    {
+      "reportSection": "Transversal",
       "artifactId": "D-TEC-DOC-001-TECHNOLOGY-ARCHITECTURE",
       "path": "04_Architecture_Landscape/D-TEC-DOC-001_Technology_Architecture_Baseline_MININTER.docx"
     },
@@ -559,6 +589,11 @@
     {
       "reportSection": "Transversal",
       "artifactId": "FUNCTIONAL-DECOMPOSITION-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Functional_Decomposition_Diagram_MININTER.archimate"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "FUNCTIONAL-DECOMPOSITION-DIAGRAM-MININTER",
       "path": "04_Architecture_Landscape/Functional_Decomposition_Diagram_MININTER.png"
     },
     {
@@ -605,6 +640,11 @@
       "reportSection": "Fase B",
       "artifactId": "B-PROC-001",
       "path": "04_Architecture_Landscape/Procesos_Criticos_Seguridad.md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "PRODUCT-LIFECYCLE-DIAGRAM-MININTER",
+      "path": "04_Architecture_Landscape/Product_Lifecycle_Diagram_MININTER.archimate"
     },
     {
       "reportSection": "Transversal",
@@ -678,6 +718,11 @@
     },
     {
       "reportSection": "Transversal",
+      "artifactId": "06-ARTEFACTOS-ARTEFACTS-TEMPLATES",
+      "path": "06_Reference_Library/Artefactos (Artefacts) - Templates.zip"
+    },
+    {
+      "reportSection": "Transversal",
       "artifactId": "COBERTURA-COMPONENTES-TENDENCIAS-AE-MININTER",
       "path": "06_Reference_Library/Cobertura_Componentes_Tendencias_AE_MININTER.docx"
     },
@@ -685,6 +730,11 @@
       "reportSection": "Transversal",
       "artifactId": "DEEP-RESEARCH-REPORT",
       "path": "06_Reference_Library/deep-research-report (1).md"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "06-ENTREGABLES-DELIVERABLES-TEMPLATES",
+      "path": "06_Reference_Library/Entregables (deliverables) - Templates .zip"
     },
     {
       "reportSection": "Transversal",
@@ -763,8 +813,33 @@
     },
     {
       "reportSection": "Transversal",
+      "artifactId": "G-CHG-FRM-001-CHANGE-REQUESTS",
+      "path": "07_Governance_Log/G-CHG-FRM-001_Change_Requests_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "G-COM-DOC-001-COMPLIANCE-ASSESSMENTS",
+      "path": "07_Governance_Log/G-COM-DOC-001_Compliance_Assessments_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "G-CON-DOC-001-ARCHITECTURE-CONTRACTS",
+      "path": "07_Governance_Log/G-CON-DOC-001_Architecture_Contracts_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "G-GOV-DOC-001-IMPLEMENTATION-GOVERNANCE",
+      "path": "07_Governance_Log/G-GOV-DOC-001_Implementation_Governance_Model_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
       "artifactId": "G-PIR-DOC-001-POST-IMPLEMENTATION",
       "path": "07_Governance_Log/G-PIR-DOC-001_Post_Implementation_Review_MININTER.docx"
+    },
+    {
+      "reportSection": "Transversal",
+      "artifactId": "G-SBB-DOC-001-SOLUTION-BUILDING",
+      "path": "07_Governance_Log/G-SBB-DOC-001_Solution_Building_Blocks_MININTER.docx"
     },
     {
       "reportSection": "Transversal",

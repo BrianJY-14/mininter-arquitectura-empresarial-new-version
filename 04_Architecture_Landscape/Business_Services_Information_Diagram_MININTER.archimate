@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Business Services and Information - Fase B" id="id-bsid" version="4.9.0">
+  <folder name="Business" id="f-1" type="business">
+    <element xsi:type="archimate:BusinessRole" name="Entidades adscritas / fuentes (vía PIDE)" id="FUENTES" documentation=""/>
+    <element xsi:type="archimate:BusinessRole" name="DGCS / ONASC (opera)" id="DGCS" documentation=""/>
+    <element xsi:type="archimate:BusinessRole" name="EA Function (motor analítico)" id="EAF" documentation=""/>
+    <element xsi:type="archimate:BusinessRole" name="DGIS (gobierna · accountable)" id="DGIS" documentation=""/>
+    <element xsi:type="archimate:BusinessRole" name="Alta Dirección / Comité Gob. AE" id="ALTA" documentation=""/>
+    <element xsi:type="archimate:BusinessRole" name="DGSC / SINASEC" id="SINASEC" documentation=""/>
+    <element xsi:type="archimate:BusinessRole" name="Municipios y regiones" id="MUNI" documentation=""/>
+    <element xsi:type="archimate:BusinessRole" name="Ciudadanía" id="CIUD" documentation=""/>
+    <element xsi:type="archimate:BusinessObject" name="IncidenteDelictivo / DenunciaCiudadana" id="I1" documentation=""/>
+    <element xsi:type="archimate:BusinessObject" name="EventoVideovigilancia (agregado)" id="I2" documentation=""/>
+    <element xsi:type="archimate:BusinessObject" name="UnidadTerritorial / Var. sociodemográfica" id="I3" documentation=""/>
+    <element xsi:type="archimate:BusinessObject" name="SnapshotCapacidadPNP (agregado)" id="I4" documentation=""/>
+    <element xsi:type="archimate:BusinessObject" name="Indicadores / series históricas" id="I5" documentation=""/>
+    <element xsi:type="archimate:BusinessObject" name="PatrónTerritorialIncidencia" id="DPAT" documentation=""/>
+    <element xsi:type="archimate:BusinessObject" name="IndicadorSeguridad" id="DIND" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="Inteligencia Estratégica Territorial (servicio principal)" id="CORE" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="DiagnósticoTerritorialSeguridad" id="SDIAG" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="ZonaRiesgoTerritorial" id="SZONA" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="EscenarioPriorización" id="SESC" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="ReporteSeguimientoSINASEC" id="SREP" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="AlertaCiudadana (acotada)" id="SALERT" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="Dashboard / Mapa de calor" id="SDASH" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="Gobierno de Datos (calidad, linaje, protección)" id="GOV" documentation=""/>
+    <element xsi:type="archimate:BusinessService" name="Interoperabilidad gobernada (PIDE)" id="PIDE" documentation=""/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:AccessRelationship" id="r0" source="FUENTES" target="I1" name="provee"/>
+    <element xsi:type="archimate:AccessRelationship" id="r1" source="I1" target="CORE" name="consume"/>
+    <element xsi:type="archimate:AccessRelationship" id="r2" source="FUENTES" target="I2" name="provee"/>
+    <element xsi:type="archimate:AccessRelationship" id="r3" source="I2" target="CORE" name="consume"/>
+    <element xsi:type="archimate:AccessRelationship" id="r4" source="FUENTES" target="I3" name="provee"/>
+    <element xsi:type="archimate:AccessRelationship" id="r5" source="I3" target="CORE" name="consume"/>
+    <element xsi:type="archimate:AccessRelationship" id="r6" source="FUENTES" target="I4" name="provee"/>
+    <element xsi:type="archimate:AccessRelationship" id="r7" source="I4" target="CORE" name="consume"/>
+    <element xsi:type="archimate:AccessRelationship" id="r8" source="FUENTES" target="I5" name="provee"/>
+    <element xsi:type="archimate:AccessRelationship" id="r9" source="I5" target="CORE" name="consume"/>
+    <element xsi:type="archimate:ServingRelationship" id="r10" source="PIDE" target="CORE" name="gobierna"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r11" source="DGCS" target="CORE" name="opera"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r12" source="EAF" target="CORE" name="opera"/>
+    <element xsi:type="archimate:AccessRelationship" id="r13" source="CORE" target="DPAT" name="genera"/>
+    <element xsi:type="archimate:AccessRelationship" id="r14" source="CORE" target="DIND" name="genera"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r15" source="CORE" target="SDIAG" name="realiza"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r16" source="CORE" target="SZONA" name="realiza"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r17" source="CORE" target="SESC" name="realiza"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r18" source="CORE" target="SREP" name="realiza"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r19" source="CORE" target="SALERT" name="realiza"/>
+    <element xsi:type="archimate:RealizationRelationship" id="r20" source="CORE" target="SDASH" name="realiza"/>
+    <element xsi:type="archimate:AccessRelationship" id="r21" source="DPAT" target="SDIAG" name="usa"/>
+    <element xsi:type="archimate:AccessRelationship" id="r22" source="DPAT" target="SESC" name="usa"/>
+    <element xsi:type="archimate:AccessRelationship" id="r23" source="DIND" target="SREP" name="usa"/>
+    <element xsi:type="archimate:AccessRelationship" id="r24" source="DIND" target="SDASH" name="usa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r25" source="SDIAG" target="ALTA" name="informa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r26" source="SESC" target="ALTA" name="informa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r27" source="SZONA" target="SINASEC" name="informa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r28" source="SREP" target="MUNI" name="informa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r29" source="SALERT" target="CIUD" name="informa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r30" source="SDASH" target="ALTA" name="informa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r31" source="SDASH" target="SINASEC" name="informa"/>
+    <element xsi:type="archimate:ServingRelationship" id="r32" source="GOV" target="CORE" name="gobierna"/>
+    <element xsi:type="archimate:AssignmentRelationship" id="r33" source="DGIS" target="GOV" name="gobierna"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Business Services and Information" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-FUENTES" archimateElement="FUENTES">
+        <bounds x="20" y="408" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-FUENTES" target="do-I1" archimateRelationship="r0" name="provee"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-FUENTES" target="do-I2" archimateRelationship="r2" name="provee"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-FUENTES" target="do-I3" archimateRelationship="r4" name="provee"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-6" source="do-FUENTES" target="do-I4" archimateRelationship="r6" name="provee"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-8" source="do-FUENTES" target="do-I5" archimateRelationship="r8" name="provee"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-DGCS" archimateElement="DGCS">
+        <bounds x="336" y="20" width="216" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-11" source="do-DGCS" target="do-CORE" archimateRelationship="r11" name="opera"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-EAF" archimateElement="EAF">
+        <bounds x="328" y="117" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-12" source="do-EAF" target="do-CORE" archimateRelationship="r12" name="opera"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-DGIS" archimateElement="DGIS">
+        <bounds x="20" y="699" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-33" source="do-DGIS" target="do-GOV" archimateRelationship="r33" name="gobierna"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-ALTA" archimateElement="ALTA" targetConnections="conn-25 conn-26 conn-30">
+        <bounds x="1564" y="275" width="230" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SINASEC" archimateElement="SINASEC" targetConnections="conn-27 conn-31">
+        <bounds x="1595" y="418" width="168" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-MUNI" archimateElement="MUNI" targetConnections="conn-28">
+        <bounds x="1568" y="617" width="223" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-CIUD" archimateElement="CIUD" targetConnections="conn-29">
+        <bounds x="1302" y="735" width="136" height="54"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-I1" archimateElement="I1" targetConnections="conn-0">
+        <bounds x="328" y="408" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-I1" target="do-CORE" archimateRelationship="r1" name="consume"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-I2" archimateElement="I2" targetConnections="conn-2">
+        <bounds x="328" y="505" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-I2" target="do-CORE" archimateRelationship="r3" name="consume"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-I3" archimateElement="I3" targetConnections="conn-4">
+        <bounds x="328" y="602" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-5" source="do-I3" target="do-CORE" archimateRelationship="r5" name="consume"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-I4" archimateElement="I4" targetConnections="conn-6">
+        <bounds x="328" y="214" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-7" source="do-I4" target="do-CORE" archimateRelationship="r7" name="consume"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-I5" archimateElement="I5" targetConnections="conn-8">
+        <bounds x="328" y="311" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-9" source="do-I5" target="do-CORE" archimateRelationship="r9" name="consume"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-DPAT" archimateElement="DPAT" targetConnections="conn-13">
+        <bounds x="946" y="183" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-21" source="do-DPAT" target="do-SDIAG" archimateRelationship="r21" name="usa"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-22" source="do-DPAT" target="do-SESC" archimateRelationship="r22" name="usa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-DIND" archimateElement="DIND" targetConnections="conn-14">
+        <bounds x="961" y="454" width="200" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-23" source="do-DIND" target="do-SREP" archimateRelationship="r23" name="usa"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-24" source="do-DIND" target="do-SDASH" archimateRelationship="r24" name="usa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-CORE" archimateElement="CORE" targetConnections="conn-1 conn-3 conn-5 conn-7 conn-9 conn-10 conn-11 conn-12 conn-32">
+        <bounds x="637" y="408" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-13" source="do-CORE" target="do-DPAT" archimateRelationship="r13" name="genera"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-14" source="do-CORE" target="do-DIND" archimateRelationship="r14" name="genera"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-15" source="do-CORE" target="do-SDIAG" archimateRelationship="r15" name="realiza"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-16" source="do-CORE" target="do-SZONA" archimateRelationship="r16" name="realiza"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-17" source="do-CORE" target="do-SESC" archimateRelationship="r17" name="realiza"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-18" source="do-CORE" target="do-SREP" archimateRelationship="r18" name="realiza"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-19" source="do-CORE" target="do-SALERT" archimateRelationship="r19" name="realiza"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-20" source="do-CORE" target="do-SDASH" archimateRelationship="r20" name="realiza"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SDIAG" archimateElement="SDIAG" targetConnections="conn-15 conn-21">
+        <bounds x="1255" y="178" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-25" source="do-SDIAG" target="do-ALTA" archimateRelationship="r25" name="informa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SZONA" archimateElement="SZONA" targetConnections="conn-16">
+        <bounds x="950" y="551" width="223" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-27" source="do-SZONA" target="do-SINASEC" archimateRelationship="r27" name="informa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SESC" archimateElement="SESC" targetConnections="conn-17 conn-22">
+        <bounds x="1259" y="275" width="223" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-26" source="do-SESC" target="do-ALTA" archimateRelationship="r26" name="informa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SREP" archimateElement="SREP" targetConnections="conn-18 conn-23">
+        <bounds x="1255" y="617" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-28" source="do-SREP" target="do-MUNI" archimateRelationship="r28" name="informa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SALERT" archimateElement="SALERT" targetConnections="conn-19">
+        <bounds x="946" y="735" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-29" source="do-SALERT" target="do-CIUD" archimateRelationship="r29" name="informa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-SDASH" archimateElement="SDASH" targetConnections="conn-20 conn-24">
+        <bounds x="1255" y="372" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-30" source="do-SDASH" target="do-ALTA" archimateRelationship="r30" name="informa"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-31" source="do-SDASH" target="do-SINASEC" archimateRelationship="r31" name="informa"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-GOV" archimateElement="GOV" targetConnections="conn-33">
+        <bounds x="328" y="699" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-32" source="do-GOV" target="do-CORE" archimateRelationship="r32" name="gobierna"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-PIDE" archimateElement="PIDE">
+        <bounds x="328" y="796" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-10" source="do-PIDE" target="do-CORE" archimateRelationship="r10" name="gobierna"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>

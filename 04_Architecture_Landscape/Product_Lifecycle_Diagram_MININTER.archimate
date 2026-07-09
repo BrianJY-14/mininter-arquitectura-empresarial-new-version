@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="Product Lifecycle - Fase B" id="id-plc" version="4.9.0">
+  <folder name="Business" id="f-1" type="business">
+    <element xsi:type="archimate:Product" name="Servicio de Inteligencia Estratégica Territorial (ZonaRiesgoTerritorial)" id="PROD" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="1. Concepción / Diseño (Preliminar–B)" id="P1" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="2. Introducción / Piloto (T1–T2 · 2026)" id="P2" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="3. Crecimiento / Despliegue (T2–T3 · 2026-27)" id="P3" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="4. Madurez / Operación (T3+ · 2027-28)" id="P4" documentation=""/>
+    <element xsi:type="archimate:BusinessProcess" name="5. Declive / Retiro o Reemplazo (Fase H)" id="P5" documentation=""/>
+  </folder>
+  <folder name="Relations" id="f-rel" type="relations">
+    <element xsi:type="archimate:AssociationRelationship" id="pl0" source="PROD" target="P1" name="ciclo de vida"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="pl1" source="P1" target="P2"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="pl2" source="P2" target="P3"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="pl3" source="P3" target="P4"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="pl4" source="P4" target="P5"/>
+  </folder>
+  <folder name="Views" id="f-view" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Product Lifecycle" id="view-1">
+      <child xsi:type="archimate:DiagramObject" id="do-PROD" archimateElement="PROD">
+        <bounds x="20" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-0" source="do-PROD" target="do-P1" archimateRelationship="pl0" name="ciclo de vida"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P1" archimateElement="P1" targetConnections="conn-0">
+        <bounds x="328" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-1" source="do-P1" target="do-P2" archimateRelationship="pl1"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P2" archimateElement="P2" targetConnections="conn-1">
+        <bounds x="637" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-2" source="do-P2" target="do-P3" archimateRelationship="pl2"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P3" archimateElement="P3" targetConnections="conn-2">
+        <bounds x="946" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-3" source="do-P3" target="do-P4" archimateRelationship="pl3"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P4" archimateElement="P4" targetConnections="conn-3">
+        <bounds x="1255" y="20" width="230" height="54"/>
+        <sourceConnection xsi:type="archimate:Connection" id="conn-4" source="do-P4" target="do-P5" archimateRelationship="pl4"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="do-P5" archimateElement="P5" targetConnections="conn-4">
+        <bounds x="1564" y="20" width="230" height="54"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>
